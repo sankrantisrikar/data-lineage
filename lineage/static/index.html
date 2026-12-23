@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="page-mode" content="live">
+<title>Data Lineage: a plant shop's warehouse, column by column</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-state="loading">
+<div class="replay-notice" id="replay-notice" hidden></div>
+<header class="top">
+  <div class="title">
+    <h1>Data Lineage</h1>
+    <p>Which source columns does a report depend on, and through which SQL? The shop is invented.</p>
+  </div>
+  <nav class="modes" aria-label="What to do">
+    <button data-mode="trace" aria-pressed="true">Trace a column</button>
+    <button data-mode="break" aria-pressed="false">Break a source</button>
+    <button data-mode="query" aria-pressed="false">Test a query</button>
+  </nav>
+  <button class="primary" id="guide-start" disabled>Guided demo</button>
+</header>
+<section class="guide" id="guide" aria-live="polite" hidden>
+  <div>
+    <span class="guide-count" id="guide-count"></span>
+    <strong id="guide-title"></strong>
+    <span id="guide-text"></span>
+  </div>
+  <div class="guide-buttons">
+    <button class="quiet" id="guide-close">Close</button>
+    <button class="primary" id="guide-next">Next</button>
+  </div>
+</section>
+<p class="problem" id="problem" role="alert" hidden></p>
+<main>
+  <section class="map" id="map" aria-label="Tables, from sources to reports"><p class="soft">Reading the SQL and building the shop…</p></section>
+  <section class="panel" id="panel" aria-live="polite" aria-label="Details"></section>
+</main>
+<footer id="footer">Every line comes from reading the SQL. Every failed check comes from really breaking the data and rebuilding the tables.</footer>
+<noscript><p class="problem">This page needs JavaScript.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

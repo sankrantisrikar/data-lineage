@@ -57,12 +57,15 @@ def compare(sql: str, seed: int, trials: int, analyser: Callable[[str], Claims] 
         return None
     missed = []
     for output, sources in claims.items():
-        missed += [f"{output} depends on {source}" for source in sorted(seen.changed[output] - set(sources))]
-        missed += [f"{output} gets a value from {source}" for source in sorted(seen.marked[output] - values_in(sources))]
+        unclaimed = seen.changed[output] - set(sources)
+        not_a_value = seen.marked[output] - values_in(sources)
+        missed += [f"{output} depends on {source}" for source in sorted(unclaimed)]
+        missed += [f"{output} gets a value from {source}" for source in sorted(not_a_value)]
     return Comparison(sql, claims, seen.changed, seen.marked, seen.runs, missed)
 
 
-def compare_generated(seed: int, trials: int = 5, analyser: Callable[[str], Claims] = engine_claims) -> Comparison | None:
+def compare_generated(seed: int, trials: int = 5,
+                      analyser: Callable[[str], Claims] = engine_claims) -> Comparison | None:
     sql, outputs = generate(SCHEMA, seed)
     result = compare(sql, seed, trials, analyser)
     if result and list(result.claims) != outputs:

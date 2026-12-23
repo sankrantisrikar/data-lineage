@@ -44,7 +44,9 @@ def tied_for_first(suspects: list[Suspect]) -> set[str]:
     return {suspect.table for suspect in suspects if suspects[0].score - suspect.score < 1e-9}
 
 
-def blamed(results: list[Result], failed_models: list[str], alert: Node, rates: Rates) -> tuple[dict[str, set[str]], list[str]]:
+def blamed(results: list[Result], failed_models: list[str], alert: Node,
+           rates: Rates) -> tuple[dict[str, set[str]], list[str]]:
+    """What each rule blames, and the full order of the ranking."""
     lineage = warehouse_lineage()
     graph = with_failed_builds(lineage, failed_models)
     suspects = rank_causes(graph, lineage.parents, alert, results, rates)
@@ -130,7 +132,8 @@ def main() -> None:
     by_kind = {}
     for kind in sorted({case["kind"] for case in cases}):
         mine = [case for case in cases if case["kind"] == kind]
-        by_kind[kind] = {"cases": len(mine), "noticed_at_the_broken_table": sum(case["noticed_at_fault"] for case in mine),
+        by_kind[kind] = {"cases": len(mine),
+                         "noticed_at_the_broken_table": sum(case["noticed_at_fault"] for case in mine),
                          "noticed_anywhere": sum(case["failed_checks"] > 0 for case in mine),
                          "reached_a_report": sum(case["alert"] is not None for case in mine),
                          "ranking_first": {condition: average([c for c in mine if c["alert"]], condition, "ranking")

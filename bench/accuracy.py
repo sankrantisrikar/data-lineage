@@ -81,7 +81,8 @@ def main() -> None:
         "scores": scores,
         "queries_with_every_value_right": {method: sum(values_right(method)) for method in METHODS},
         "engine_against_sqlglot_on_values": {
-            "only_engine_right": only_engine, "only_sqlglot_right": only_sqlglot, "p": sign_test(only_engine, only_sqlglot)},
+            "only_engine_right": only_engine, "only_sqlglot_right": only_sqlglot,
+            "p": sign_test(only_engine, only_sqlglot)},
         "sqlglot_value_differences": {
             query.name: {
                 "extra": sorted(f"{o} <- {s}" for o, s, _ in triples(answer, VALUE) - triples(query.expected, VALUE)),

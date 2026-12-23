@@ -4,9 +4,10 @@ from __future__ import annotations
 from statistics import median
 from time import perf_counter
 
+from sqlglot import parse_one
+
 from lineage.graph import FILTER, ROWS, VALUE, Edge, Graph, Node
 from lineage.resolve import analyse
-from sqlglot import parse_one
 from verify.baselines import by_sqlglot
 
 from .common import save

@@ -38,8 +38,8 @@ KNOWN_PARTS: dict[type[exp.Expression], set[str]] = {
 
 # For these, the resolver visits every part, so the parts need no list.
 PLAIN = {
-    exp.Identifier, exp.Literal, exp.Null, exp.Boolean, exp.Var, exp.DataType, exp.DataTypeParam, exp.Interval, exp.Alias, exp.Paren,
-    exp.Tuple, exp.Ordered, exp.WindowSpec, exp.Case, exp.If, exp.Cast, exp.TryCast,
+    exp.Identifier, exp.Literal, exp.Null, exp.Boolean, exp.Var, exp.DataType, exp.DataTypeParam, exp.Interval,
+    exp.Alias, exp.Paren, exp.Tuple, exp.Ordered, exp.WindowSpec, exp.Case, exp.If, exp.Cast, exp.TryCast,
     exp.And, exp.Or, exp.Not, exp.EQ, exp.NEQ, exp.GT, exp.GTE, exp.LT, exp.LTE, exp.Is, exp.NullSafeEQ,
     exp.NullSafeNEQ, exp.Between, exp.Like, exp.ILike, exp.Any, exp.All,
     exp.Add, exp.Sub, exp.Mul, exp.Div, exp.IntDiv, exp.Mod, exp.Neg, exp.DPipe,
@@ -97,6 +97,8 @@ def check(tree: exp.Expression, text: SqlText) -> None:
     if not isinstance(tree, exp.Query):
         raise unsupported(tree, text, f"only SELECT queries are supported, not {type(tree).__name__.upper()}", start=0)
     for node in tree.walk():
+        if isinstance(node, exp.Select) and not node.expressions:
+            raise unsupported(node, text, "this SELECT has no columns", "SELECT")
         if type(node) not in ALLOWED:
             reason, word = REASONS_BY_TYPE.get(type(node), (_not_listed(node), ""))
             raise unsupported(node, text, reason, word)

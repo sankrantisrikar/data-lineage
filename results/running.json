@@ -1,0 +1,48 @@
+{
+ "about": {
+  "date": "2026-12-23T21:49:24+00:00",
+  "commit": "d6cf73d with uncommitted changes",
+  "machine": "Darwin arm64, 10 cores",
+  "python": "3.13.5",
+  "sqlglot": "30.41.0",
+  "duckdb": "2.0.1",
+  "load_average_at_end": 18.4
+ },
+ "generated": 1500,
+ "rejected_by_duckdb": 66,
+ "refused_by_engine": [],
+ "checked": 1434,
+ "trials": 5,
+ "outputs": 3773,
+ "query_runs": 171290,
+ "average_selects": 2.8333333333333335,
+ "average_joins": 2.0453277545327753,
+ "queries_with_a_missed_dependency": 0,
+ "share_95": [
+  0.0,
+  0.002671782482854857
+ ],
+ "examples": [],
+ "seen": 14506,
+ "seen_values": 2634,
+ "claimed": 23138,
+ "claimed_and_seen": 14506,
+ "claimed_values": 4851,
+ "claimed_values_and_seen": 2634,
+ "sqlglot_failed": 0,
+ "missed": {
+  "engine": {
+   "dependencies": 0,
+   "values": 0
+  },
+  "sqlglot": {
+   "dependencies": 9159,
+   "values": 0
+  },
+  "names": {
+   "dependencies": 108,
+   "values": 727
+  }
+ },
+ "minutes": 2.3
+}

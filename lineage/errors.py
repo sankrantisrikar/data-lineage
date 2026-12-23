@@ -6,6 +6,9 @@ class LineageError(Exception):
         super().__init__(f"line {line}, column {column}: {reason}")
         self.reason, self.line, self.column = reason, line, column
 
+    def __reduce__(self):  # lets the error travel between processes
+        return type(self), (self.reason, self.line, self.column)
+
 
 class Unsupported(LineageError):
     """The SQL may be fine, but this engine does not handle it."""

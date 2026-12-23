@@ -8,6 +8,7 @@ import sys
 from concurrent.futures import ProcessPoolExecutor
 from time import perf_counter
 
+from lineage.errors import LineageError
 from verify.baselines import by_name, by_sqlglot
 from verify.compare import SCHEMA, compare_generated, values_in
 
@@ -18,7 +19,10 @@ FIRST_SEED = 100_000  # the tests and development used seeds below 10,000
 
 def one(job: tuple[int, int]) -> dict | None:
     seed, trials = job
-    result = compare_generated(seed, trials)
+    try:
+        result = compare_generated(seed, trials)
+    except LineageError as error:
+        return {"seed": seed, "refused": str(error)}
     if result is None:
         return None
     outputs = list(result.claims)
@@ -46,14 +50,16 @@ def main() -> None:
     started = perf_counter()
     with ProcessPoolExecutor(3) as pool:
         everything = list(pool.map(one, [(FIRST_SEED + i, trials) for i in range(queries)], chunksize=10))
-    done = [result for result in everything if result]
+    refused = [result for result in everything if result and "refused" in result]
+    done = [result for result in everything if result and "refused" not in result]
 
     def total(key: str) -> int:
         return sum(result[key] for result in done)
 
     bad = [{"seed": result["seed"], "problems": result["problems"]} for result in done if result["problems"]]
     save("running", {
-        "generated": queries, "rejected_by_duckdb": queries - len(done), "checked": len(done), "trials": trials,
+        "generated": queries, "rejected_by_duckdb": everything.count(None), "refused_by_engine": refused,
+        "checked": len(done), "trials": trials,
         "outputs": total("outputs"), "query_runs": total("runs"), "average_selects": total("selects") / len(done),
         "average_joins": total("joins") / len(done),
         "queries_with_a_missed_dependency": len(bad), "share_95": wilson(len(bad), len(done)), "examples": bad[:10],

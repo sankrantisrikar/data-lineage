@@ -7,13 +7,14 @@ from pathlib import Path
 
 import duckdb
 
-from .graph import ROWS, Edge, Graph, Node
+from .graph import FILTER, ROWS, Edge, Graph, Node
 from .resolve import QueryLineage, analyse
 
 FOLDER = Path(__file__).resolve().parent.parent / "warehouse"
 TODAY = "2026-06-30"
-SOURCES = ["raw_orders", "raw_order_items", "raw_products", "raw_payments", "raw_refunds", "raw_customers", "raw_visits"]
-MODELS = ["orders_clean", "order_lines", "payments_by_order", "refunds_by_order", "order_totals", "category_sales",
+SOURCES = ["raw_orders", "raw_order_items", "raw_products", "raw_refunds", "raw_payments", "raw_customers",
+           "raw_visits"]
+MODELS = ["orders_clean", "order_lines", "refunds_by_order", "payments_by_order", "order_totals", "category_sales",
           "channel_conversion", "daily_sales", "customer_value", "unpaid_orders", "country_sales"]  # in build order
 REPORTS = ["category_sales", "channel_conversion", "daily_sales", "unpaid_orders", "country_sales"]
 DATE_COLUMN = {"raw_orders": "ordered_on", "raw_payments": "paid_on", "raw_refunds": "refunded_on",
@@ -86,6 +87,13 @@ def build(seed: int = 1, faults: tuple[Fault, ...] = ()) -> Built:
     return Built(connection, failed)
 
 
+def reports_that_differ(broken: Built, healthy: Built) -> list[str]:
+    """Reports whose rows are not the same as in a healthy build, whether or not a check noticed."""
+    def rows(built: Built, report: str) -> list[str]:
+        return sorted(map(repr, built.connection.execute(f"FROM {report}").fetchall()))
+    return [report for report in REPORTS if rows(broken, report) != rows(healthy, report)]
+
+
 def _break(connection: duckdb.DuckDBPyConnection, table: str, faults: tuple[Fault, ...]) -> None:
     for fault in faults:
         if fault.table == table and fault.kind != "not_rebuilt":
@@ -148,7 +156,8 @@ def warehouse_lineage() -> WarehouseLineage:
     """Found from the SQL alone. Only the column names of the source tables come from the database."""
     catalogue = {table: list(column_types()[table]) for table in SOURCES}
     models, parents = {}, {}
-    graph = Graph(Edge(Node(table, ROWS), Node(table, column), "filter") for table in SOURCES for column in catalogue[table])
+    graph = Graph(Edge(Node(table, ROWS), Node(table, column), FILTER)
+                  for table in SOURCES for column in catalogue[table])
     for model in MODELS:
         models[model] = analyse(model_sql(model), catalogue, model)
         parents[model] = set().union(*(models[model].tables(column) for column in models[model].columns))
@@ -160,7 +169,7 @@ def warehouse_lineage() -> WarehouseLineage:
 
 def with_failed_builds(lineage: WarehouseLineage, failed_models: list[str]) -> Graph:
     """When a model does not run, all its rows stay old. So everything it reads can now affect all its rows."""
-    extra = [Edge(edge.source, Node(model, ROWS), "filter", "build")
+    extra = [Edge(edge.source, Node(model, ROWS), FILTER, "build")
              for model in failed_models for edge in lineage.models[model].graph.edges
              if edge.source.table in lineage.parents[model]]
     return Graph(lineage.graph.edges + extra)

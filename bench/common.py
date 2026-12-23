@@ -18,8 +18,9 @@ RESULTS = ROOT / "results"
 def save(name: str, result: dict) -> None:
     RESULTS.mkdir(exist_ok=True)
     git = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True)
-    changed = subprocess.run(["git", "status", "--porcelain", "--", "lineage", "verify", "warehouse", "fixtures", "bench"],
-                             cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    code = ["lineage", "verify", "warehouse", "fixtures", "bench"]
+    changed = subprocess.run(["git", "status", "--porcelain", "--", *code], cwd=ROOT, capture_output=True,
+                             text=True).stdout.strip()
     about = {
         "date": datetime.now(UTC).isoformat(timespec="seconds"),
         "commit": git.stdout.strip() + (" with uncommitted changes" if changed else ""),

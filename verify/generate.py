@@ -53,14 +53,20 @@ class Generator:
 
     def query(self) -> tuple[str, list[str]]:
         """The SQL and the names of its output columns."""
-        parts = []
+        parts: dict[str, str] = {}
         for _ in range(self.rng.choice([0, 0, 1, 1, 2])):
             sql, columns = self.body(depth=1)
             name = self.fresh("cte")
-            parts.append(f"{name} AS (\n{sql}\n)")
+            parts[name] = f"{name} AS (\n{sql}\n)"
             self.ctes[name] = columns
         sql, columns = self.body(depth=2)
-        return ("WITH " + ", ".join(parts) + "\n" if parts else "") + sql, [name for name, _ in columns]
+        # DuckDB never checks a CTE that nothing reads, so an unused one could be invalid without an error.
+        used, rest = [], sql
+        for name in reversed(parts):
+            if f"{name} AS " in rest:
+                used.insert(0, parts[name])
+                rest += parts[name]
+        return ("WITH " + ", ".join(used) + "\n" if used else "") + sql, [name for name, _ in columns]
 
     def body(self, depth: int, kinds: list[str] | None = None) -> tuple[str, list[Column]]:
         if depth and kinds is None and self.chance(0.2):
@@ -111,9 +117,9 @@ class Generator:
                 for name, kind in self.schema[table].items() if name != key]
         picked = self.rng.sample(free, 2)
         names = self.rng.sample(NAMES, 3)
-        items = [f"{key} AS {names[0]}", *(f"{ref} AS {name}" for (ref, _), name in zip(picked, names[1:], strict=True))]
+        items = [f"{key} AS {names[0]}", f"{picked[0][0]} AS {names[1]}", f"{picked[1][0]} AS {names[2]}"]
         sql = f"SELECT {', '.join(items)}\nFROM {left} AS l {side}JOIN {right} AS r USING ({key})"
-        return sql, [(names[0], "int"), *((name, kind) for (_, kind), name in zip(picked, names[1:], strict=True))]
+        return sql, list(zip(names, ["int", picked[0][1], picked[1][1]], strict=True))
 
     # Expressions
 

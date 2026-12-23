@@ -1,0 +1,180 @@
+{
+ "about": {
+  "date": "2026-12-23T22:00:10+00:00",
+  "commit": "10ef261",
+  "machine": "Darwin arm64, 10 cores",
+  "python": "3.13.5",
+  "sqlglot": "30.41.0",
+  "duckdb": "2.0.1",
+  "load_average_at_end": 4.6
+ },
+ "repeats": 7,
+ "queries": [
+  {
+   "ctes": 1,
+   "characters": 50,
+   "edges": 50,
+   "parse_only": {
+    "median": 0.10225002188235521,
+    "fastest": 0.09737501386553049,
+    "slowest": 0.1332910032942891
+   },
+   "engine": {
+    "median": 0.271500030066818,
+    "fastest": 0.25954103330150247,
+    "slowest": 0.2830000012181699
+   },
+   "sqlglot_lineage": {
+    "median": 2.7237500180490315,
+    "fastest": 2.492082945536822,
+    "slowest": 4.026583977974951
+   }
+  },
+  {
+   "ctes": 5,
+   "characters": 1286,
+   "edges": 214,
+   "parse_only": {
+    "median": 1.6666249721311033,
+    "fastest": 1.6340420115739107,
+    "slowest": 2.5065000518225133
+   },
+   "engine": {
+    "median": 4.380333004519343,
+    "fastest": 4.061957995872945,
+    "slowest": 4.718792042694986
+   },
+   "sqlglot_lineage": {
+    "median": 18.682792026083916,
+    "fastest": 18.03295803256333,
+    "slowest": 32.03866700641811
+   }
+  },
+  {
+   "ctes": 10,
+   "characters": 2831,
+   "edges": 419,
+   "parse_only": {
+    "median": 3.413915983401239,
+    "fastest": 3.3673339639790356,
+    "slowest": 4.669457965064794
+   },
+   "engine": {
+    "median": 9.56208404386416,
+    "fastest": 9.220541978720576,
+    "slowest": 10.395582998171449
+   },
+   "sqlglot_lineage": {
+    "median": 37.94566699070856,
+    "fastest": 36.318083002697676,
+    "slowest": 63.42050002422184
+   }
+  },
+  {
+   "ctes": 20,
+   "characters": 5951,
+   "edges": 829,
+   "parse_only": {
+    "median": 8.035708975512534,
+    "fastest": 7.249667018186301,
+    "slowest": 8.493708039168268
+   },
+   "engine": {
+    "median": 21.402042009867728,
+    "fastest": 21.041082974988967,
+    "slowest": 35.002415999770164
+   },
+   "sqlglot_lineage": {
+    "median": 98.22850005002692,
+    "fastest": 75.23083296837285,
+    "slowest": 109.15395803749561
+   }
+  },
+  {
+   "ctes": 40,
+   "characters": 12191,
+   "edges": 1649,
+   "parse_only": {
+    "median": 14.860833995044231,
+    "fastest": 14.66554100625217,
+    "slowest": 14.986666035838425
+   },
+   "engine": {
+    "median": 50.86212500464171,
+    "fastest": 50.26929097948596,
+    "slowest": 85.8786660246551
+   },
+   "sqlglot_lineage": {
+    "median": 202.50974997179583,
+    "fastest": 164.77725002914667,
+    "slowest": 221.70070803258568
+   }
+  }
+ ],
+ "graphs": [
+  {
+   "tables": 100,
+   "columns": 1000,
+   "edges": 2720,
+   "reached": 43,
+   "upstream": {
+    "median": 0.03791699418798089,
+    "fastest": 0.03725005080923438,
+    "slowest": 0.06870803190395236
+   },
+   "downstream": {
+    "median": 0.014625024050474167,
+    "fastest": 0.014334043953567743,
+    "slowest": 0.01895800232887268
+   }
+  },
+  {
+   "tables": 1000,
+   "columns": 10000,
+   "edges": 33320,
+   "reached": 2428,
+   "upstream": {
+    "median": 2.818125009071082,
+    "fastest": 2.7583749615587294,
+    "slowest": 2.846707997377962
+   },
+   "downstream": {
+    "median": 1.0243330034427345,
+    "fastest": 1.0137080098502338,
+    "slowest": 1.1991249630227685
+   }
+  },
+  {
+   "tables": 5000,
+   "columns": 50000,
+   "edges": 169320,
+   "reached": 14428,
+   "upstream": {
+    "median": 21.582874993328005,
+    "fastest": 19.38937499653548,
+    "slowest": 22.149209049530327
+   },
+   "downstream": {
+    "median": 7.83979200059548,
+    "fastest": 7.436957967001945,
+    "slowest": 9.1994579997845
+   }
+  },
+  {
+   "tables": 10000,
+   "columns": 100000,
+   "edges": 339320,
+   "reached": 29428,
+   "upstream": {
+    "median": 48.74295799527317,
+    "fastest": 47.61658300412819,
+    "slowest": 50.49320898251608
+   },
+   "downstream": {
+    "median": 18.064290983602405,
+    "fastest": 17.465958022512496,
+    "slowest": 21.93954196991399
+   }
+  }
+ ]
+}

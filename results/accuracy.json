@@ -1,0 +1,336 @@
+{
+ "about": {
+  "date": "2026-12-23T21:57:27+00:00",
+  "commit": "10ef261",
+  "machine": "Darwin arm64, 10 cores",
+  "python": "3.13.5",
+  "sqlglot": "30.41.0",
+  "duckdb": "2.0.1",
+  "load_average_at_end": 3.8
+ },
+ "queries": 51,
+ "outputs": 110,
+ "scores": {
+  "engine": {
+   "value": {
+    "right": 113,
+    "wrong": 0,
+    "missed": 0,
+    "precision": 1.0,
+    "precision_95": [
+     1.0,
+     1.0
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "filter": {
+    "right": 195,
+    "wrong": 0,
+    "missed": 0,
+    "precision": 1.0,
+    "precision_95": [
+     1.0,
+     1.0
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "either": {
+    "right": 308,
+    "wrong": 0,
+    "missed": 0,
+    "precision": 1.0,
+    "precision_95": [
+     1.0,
+     1.0
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "sqlglot": {
+   "value": {
+    "right": 113,
+    "wrong": 14,
+    "missed": 0,
+    "precision": 0.889763779527559,
+    "precision_95": [
+     0.8153846153846154,
+     0.9583333333333334
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "filter": {
+    "right": 0,
+    "wrong": 0,
+    "missed": 195,
+    "precision": 0.0,
+    "precision_95": [
+     0.0,
+     0.0
+    ],
+    "recall": 0.0,
+    "recall_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "either": {
+    "right": 127,
+    "wrong": 0,
+    "missed": 181,
+    "precision": 1.0,
+    "precision_95": [
+     1.0,
+     1.0
+    ],
+    "recall": 0.41233766233766234,
+    "recall_95": [
+     0.33753148614609574,
+     0.503731343283582
+    ]
+   }
+  },
+  "names": {
+   "value": {
+    "right": 95,
+    "wrong": 35,
+    "missed": 18,
+    "precision": 0.7307692307692307,
+    "precision_95": [
+     0.6521739130434783,
+     0.8125
+    ],
+    "recall": 0.8407079646017699,
+    "recall_95": [
+     0.7520661157024794,
+     0.9272727272727272
+    ]
+   },
+   "filter": {
+    "right": 179,
+    "wrong": 129,
+    "missed": 16,
+    "precision": 0.5811688311688312,
+    "precision_95": [
+     0.49407114624505927,
+     0.6564245810055865
+    ],
+    "recall": 0.9179487179487179,
+    "recall_95": [
+     0.8571428571428571,
+     0.9631336405529954
+    ]
+   },
+   "either": {
+    "right": 301,
+    "wrong": 137,
+    "missed": 7,
+    "precision": 0.6872146118721462,
+    "precision_95": [
+     0.6311881188118812,
+     0.7392120075046904
+    ],
+    "recall": 0.9772727272727273,
+    "recall_95": [
+     0.9456869009584664,
+     1.0
+    ]
+   }
+  }
+ },
+ "queries_with_every_value_right": {
+  "engine": 51,
+  "sqlglot": 43,
+  "names": 23
+ },
+ "engine_against_sqlglot_on_values": {
+  "only_engine_right": 8,
+  "only_sqlglot_right": 0,
+  "p": 0.0078125
+ },
+ "sqlglot_value_differences": {
+  "using_takes_the_left_column": {
+   "extra": [
+    "customer_id <- events.customer_id"
+   ],
+   "missing": []
+  },
+  "except_right_side_only_filters": {
+   "extra": [
+    "id <- orders.customer_id"
+   ],
+   "missing": []
+  },
+  "intersect_right_side_only_filters": {
+   "extra": [
+    "id <- orders.customer_id",
+    "tier <- orders.day"
+   ],
+   "missing": []
+  },
+  "star_with_using": {
+   "extra": [
+    "order_id <- refunds.order_id"
+   ],
+   "missing": []
+  },
+  "window_keys_choose_rows": {
+   "extra": [
+    "running <- orders.customer_id",
+    "running <- orders.day",
+    "running <- orders.id"
+   ],
+   "missing": []
+  },
+  "rank_has_no_value": {
+   "extra": [
+    "place <- products.category",
+    "place <- products.id",
+    "place <- products.price"
+   ],
+   "missing": []
+  },
+  "aggregate_filter_clause": {
+   "extra": [
+    "a_score <- events.kind"
+   ],
+   "missing": []
+  },
+  "ordered_aggregate": {
+   "extra": [
+    "kinds <- events.day",
+    "kinds <- events.id"
+   ],
+   "missing": []
+  }
+ },
+ "refused_set": {
+  "recursive_cte": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "natural_join": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "lateral_join": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "pivot": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "unnest": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "table_function": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "values_list": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "rollup": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "group_by_all": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "named_window": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "unknown_function": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "table_sample": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "star_replace": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "union_by_name": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "whole_row_as_a_value": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "from_first": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "update_statement": {
+   "engine": "refused with a position",
+   "sqlglot": "raised an error"
+  },
+  "two_statements": {
+   "engine": "refused with a position",
+   "sqlglot": "raised an error"
+  },
+  "two_outputs_with_one_name": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "syntax_error": {
+   "engine": "refused with a position",
+   "sqlglot": "raised an error"
+  },
+  "unknown_table": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "unknown_column": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "unknown_qualified_column": {
+   "engine": "refused with a position",
+   "sqlglot": "raised an error"
+  },
+  "ambiguous_column": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "cte_out_of_scope": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "sibling_subquery_not_visible": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "alias_used_before_it_is_defined": {
+   "engine": "refused with a position",
+   "sqlglot": "answered"
+  },
+  "union_of_different_widths": {
+   "engine": "refused with a position",
+   "sqlglot": "raised an error"
+  }
+ }
+}

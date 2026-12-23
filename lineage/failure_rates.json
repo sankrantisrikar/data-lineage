@@ -1,0 +1,23 @@
+{
+ "here / row count": 0.75,
+ "here / freshness": 0.34,
+ "here / build": 0.0147,
+ "here / column exists": 0.1866,
+ "here / empty values": 0.4754,
+ "here / average": 0.6056,
+ "here / known values": 0.4032,
+ "value / row count": 0.5,
+ "value / freshness": 0.5,
+ "value / build": 0.5,
+ "value / column exists": 0.0019,
+ "value / empty values": 0.1927,
+ "value / average": 0.6268,
+ "value / known values": 0.3696,
+ "filter / row count": 0.2477,
+ "filter / freshness": 0.1906,
+ "filter / build": 0.0495,
+ "filter / column exists": 0.0002,
+ "filter / empty values": 0.0041,
+ "filter / average": 0.2884,
+ "filter / known values": 0.002
+}

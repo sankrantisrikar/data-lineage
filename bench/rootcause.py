@@ -11,7 +11,7 @@ from time import perf_counter
 
 from lineage.checks import Result, run_checks
 from lineage.graph import Node
-from lineage.rootcause import furthest_failing, furthest_failing_by_column, nearest_failing, rank_causes
+from lineage.rootcause import Rates, furthest_failing, furthest_failing_by_column, nearest_failing, rank_causes
 from lineage.warehouse import (
     MODELS,
     REPORTS,
@@ -24,17 +24,18 @@ from lineage.warehouse import (
 )
 
 from .common import resample, save, sign_test
+from .learn_rates import count_failures, rates_without
 
 METHODS = ["ranking", "nearest", "furthest", "furthest by column"]
 CONDITIONS = ["one fault", "plus an unrelated fault", "40% of tables unchecked", "both"]
 UNCHECKED = 0.4
-SEEDS_PER_FAULT = 2
+SEEDS = (21, 22)  # not the ones the rates are learned from, nor those of the first version
 
 
-def blamed(results: list[Result], failed_models: list[str], alert: Node) -> tuple[dict[str, set[str]], list[str]]:
+def blamed(results: list[Result], failed_models: list[str], alert: Node, rates: Rates) -> tuple[dict[str, set[str]], list[str]]:
     lineage = warehouse_lineage()
     graph = with_failed_builds(lineage, failed_models)
-    suspects = rank_causes(graph, alert, results)
+    suspects = rank_causes(graph, alert, results, rates)
     failing_nodes = {result.check.node for result in results if result.failed}
     failing_tables = {node.table for node in failing_nodes}
     return {
@@ -45,8 +46,8 @@ def blamed(results: list[Result], failed_models: list[str], alert: Node) -> tupl
     }, [suspect.table for suspect in suspects]
 
 
-def one(job: tuple[Fault, int]) -> dict:
-    fault, seed = job
+def one(job: tuple[Fault, int, Rates]) -> dict:
+    fault, seed, rates = job
     rng = random.Random(f"{fault} {seed}")
     case = {"fault": str(fault), "kind": fault.kind, "table": fault.table, "seed": seed}
     alone = build(seed, (fault,))
@@ -80,7 +81,7 @@ def one(job: tuple[Fault, int]) -> dict:
             CONDITIONS, [results, both_results, visible(results), visible(both_results)],
             [alone.failed_models, both.failed_models] * 2, strict=True):
         known_errors = [model for model in build_errors if any(r.check.node.table == model for r in checked)]
-        answers, order = blamed(checked, known_errors, alert.node)
+        answers, order = blamed(checked, known_errors, alert.node, rates)
         credit[condition] = {method: (fault.table in tables) / len(tables) for method, tables in answers.items()}
         places[condition] = order.index(fault.table) + 1 if fault.table in order else None
     return case | {"alert": f"{alert.node} {alert.name}", "second_fault": str(other), "unchecked": sorted(hidden),
@@ -93,8 +94,10 @@ def average(cases: list[dict], condition: str, method: str) -> float:
 
 def main() -> None:
     started = perf_counter()
-    jobs = [(fault, seed) for fault in possible_faults() for seed in range(1, SEEDS_PER_FAULT + 1)]
     with ProcessPoolExecutor(3) as pool:
+        counts = count_failures(pool)  # each case uses rates learned from faults in the other tables only
+        jobs = [(fault, seed, rates_without(counts, left_out=fault.table))
+                for fault in possible_faults() for seed in SEEDS]
         cases = list(pool.map(one, jobs, chunksize=4))
         healthy = list(pool.map(count_false_alarms, range(5001, 5041)))
     ranked = [case for case in cases if case["alert"]]

@@ -1,17 +1,20 @@
 """Ranks the tables that could have caused an alert, and three simpler rules to compare with."""
 from __future__ import annotations
 
+import json
 from collections.abc import Iterable
 from dataclasses import dataclass
 from math import log
+from pathlib import Path
 
 from .checks import Result
-from .graph import VALUE, Graph, Node
+from .graph import Graph, Node
 
-# Chance that a check fails. Fixed before the first experiment, not tuned.
-FAILS_BY_VALUE = 0.8  # it is downstream of the cause through values
-FAILS_BY_FILTER = 0.3  # ... only through filters
-FAILS_ANYWAY = 0.02  # it is not downstream of the cause
+FAILS_ANYWAY = 0.02  # chance that a check fails although it is not downstream of the cause
+RATES_FILE = Path(__file__).parent / "failure_rates.json"
+
+# How often a check fails, by its relation to the broken column and its name, as in ("value", "average").
+Rates = dict[tuple[str, str], float]
 
 
 @dataclass(frozen=True)
@@ -24,32 +27,43 @@ class Suspect:
     healthy: int  # passed checks downstream, which speak against it
 
 
-def rank_causes(graph: Graph, alert: Node, results: Iterable[Result]) -> list[Suspect]:
+def saved_rates() -> Rates:
+    """Measured by `python -m bench.learn_rates`, which breaks the shop on purpose."""
+    return {tuple(key.split(" / ")): rate for key, rate in json.loads(RATES_FILE.read_text()).items()}
+
+
+def relations(graph: Graph, node: Node) -> dict[Node, str]:
+    """How each node hangs on a broken one: "here", "value" or "filter". The others are not affected."""
+    return graph.downstream(node) | {node: "here"}
+
+
+def rank_causes(graph: Graph, alert: Node, results: Iterable[Result], rates: Rates) -> list[Suspect]:
     """Every column upstream of the alert is a candidate. A table is as suspicious as its worst column."""
     results = list(results)
     best: dict[str, Suspect] = {}
     for node in {alert, *graph.upstream(alert)}:
         if "/" in node.table:  # a CTE or subquery, not a table
             continue
-        suspect = _suspect(graph, node, results)
+        suspect = _suspect(graph, node, results, rates)
         if node.table not in best or (suspect.score, str(node)) > (best[node.table].score, str(best[node.table].node)):
             best[node.table] = suspect
     return sorted(best.values(), key=lambda suspect: (-suspect.score, suspect.table))
 
 
-def _suspect(graph: Graph, node: Node, results: list[Result]) -> Suspect:
-    reach = graph.downstream(node) | {node: VALUE}
+def _suspect(graph: Graph, node: Node, results: list[Result], rates: Rates) -> Suspect:
+    """The score is how much better "this node broke" explains the checks than "nothing broke"."""
+    reach = relations(graph, node)
     score, explained, unexplained, healthy = 0.0, 0, 0, 0
     for result in results:
-        kind = reach.get(result.check.node)
-        chance = FAILS_ANYWAY if kind is None else FAILS_BY_VALUE if kind == VALUE else FAILS_BY_FILTER
+        relation = reach.get(result.check.node)
+        chance = rates[relation, result.check.name] if relation else FAILS_ANYWAY
         if result.failed:
             score += log(chance / FAILS_ANYWAY)
-            explained += kind is not None
-            unexplained += kind is None
+            explained += relation is not None
+            unexplained += relation is None
         else:
             score += log((1 - chance) / (1 - FAILS_ANYWAY))
-            healthy += kind is not None
+            healthy += relation is not None
     return Suspect(node.table, node, score, explained, unexplained, healthy)
 
 

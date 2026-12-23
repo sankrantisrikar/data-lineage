@@ -183,13 +183,33 @@ class Generator:
             items, after = self.windowed(view, kinds)
         else:
             items, after = [self.value(view, kind, depth) for kind in kinds], ""
+        if self.chance(0.25):
+            where, after = self.mention_an_alias(items, names, kinds, where, after, shape)
         distinct = "DISTINCT " if self.chance(0.12) else ""
         listed = ", ".join(f"{item} AS {name}" for item, name in zip(items, names, strict=True))
         if self.chance(0.12):  # every column is a sort key, so ties are identical rows
-            keys = self.rng.sample(range(1, len(kinds) + 1), len(kinds))
+            by_name = self.chance(0.5)
+            keys = self.rng.sample(names if by_name else range(1, len(kinds) + 1), len(kinds))
             after += f"\nORDER BY {', '.join(map(str, keys))} LIMIT {self.rng.randint(1, 5)}"
             return f"(SELECT {distinct}{listed}\nFROM {from_sql}{where}{after})", list(zip(names, kinds, strict=True))
         return f"SELECT {distinct}{listed}\nFROM {from_sql}{where}{after}", list(zip(names, kinds, strict=True))
+
+    def mention_an_alias(self, items: list[str], names: list[str], kinds: list[str], where: str, after: str,
+                         shape: str) -> tuple[str, str]:
+        """Use an output name inside the query. It may mean the alias or a column, and DuckDB decides which.
+
+        Sometimes DuckDB finds it ambiguous or illegal. Callers skip those queries.
+        """
+        first = self.rng.randrange(len(items))
+        test = f"{names[first]} > {self.rng.randint(0, 3)}" if kinds[first] == "int" else f"{names[first]} <> 'b'"
+        if shape == "group":
+            return where, after if "HAVING" in after else f"{after}\nHAVING {test}"
+        if self.chance(0.5) and shape == "plain":
+            return where or f"\nWHERE {test}", after
+        later = [index for index in range(first + 1, len(items)) if kinds[index] == kinds[first]]
+        if later:
+            items[self.rng.choice(later)] = f"coalesce({names[first]}, {names[first]})"
+        return where, after
 
     def grouped(self, view: View, kinds: list[str]) -> tuple[list[str], str]:
         every = [name for kind in ("int", "text") for name in view.references(kind) if "." in name]

@@ -38,7 +38,7 @@ KNOWN_PARTS: dict[type[exp.Expression], set[str]] = {
 
 # For these, the resolver visits every part, so the parts need no list.
 PLAIN = {
-    exp.Identifier, exp.Literal, exp.Null, exp.Boolean, exp.Var, exp.DataType, exp.Interval, exp.Alias, exp.Paren,
+    exp.Identifier, exp.Literal, exp.Null, exp.Boolean, exp.Var, exp.DataType, exp.DataTypeParam, exp.Interval, exp.Alias, exp.Paren,
     exp.Tuple, exp.Ordered, exp.WindowSpec, exp.Case, exp.If, exp.Cast, exp.TryCast,
     exp.And, exp.Or, exp.Not, exp.EQ, exp.NEQ, exp.GT, exp.GTE, exp.LT, exp.LTE, exp.Is, exp.NullSafeEQ,
     exp.NullSafeNEQ, exp.Between, exp.Like, exp.ILike, exp.Any, exp.All,

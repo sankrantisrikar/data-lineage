@@ -102,7 +102,7 @@ def test_guided_demo_replay(page, replay_link):
     assert page.evaluate("scrollY") == 0
     walk_the_guide(page, live=False)
     page.get_by_role("button", name="Test a query").click()
-    page.locator("#answer").wait_for()
+    page.locator("#sql").wait_for()
     for name in ("Not supported", "Ambiguous name", "A trap", "Supported"):  # every example must be in the recording
         page.get_by_role("button", name=name, exact=True).click()
         page.locator("#refusal" if name in ("Not supported", "Ambiguous name") else "#answer").wait_for()

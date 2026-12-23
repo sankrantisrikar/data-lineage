@@ -98,7 +98,7 @@ Methods, intervals, speed and raw files: [docs/benchmarks.md](docs/benchmarks.md
 
 ## What was tested
 
-168 automated tests, including these attempts to break it:
+167 automated tests, including these attempts to break it:
 
 | Attempt | Result |
 |---|---|

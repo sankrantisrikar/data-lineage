@@ -14,7 +14,7 @@ cd data-lineage
 make demo
 ```
 
-Needs Python 3.13 (tested on macOS). No API key and no account. The shop and its data are invented.
+Needs Python 3.13 (tested on macOS and in a 2-core Linux container). No API key and no account. The shop and its data are invented.
 
 ## The problem
 

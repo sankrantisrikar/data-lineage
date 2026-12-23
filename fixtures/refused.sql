@@ -1,4 +1,5 @@
--- Queries that must be refused, with the error type and where it must point.
+-- Queries that must be refused, with the error type and where it must point:
+-- at the word that causes the refusal, or at the name that cannot be found.
 
 -- name: recursive_cte
 -- expect: Unsupported 1:6
@@ -10,11 +11,11 @@ SELECT status FROM orders
 NATURAL JOIN refunds
 
 -- name: lateral_join
--- expect: Unsupported 1:39
+-- expect: Unsupported 1:43
 SELECT c.name, t.amount FROM customers c, LATERAL (SELECT amount FROM orders WHERE customer_id = c.id) t
 
 -- name: pivot
--- expect: Unsupported 1:15
+-- expect: Unsupported 1:51
 SELECT * FROM (SELECT status, amount FROM orders) PIVOT (sum(amount) FOR status IN ('a', 'b'))
 
 -- name: unnest
@@ -30,7 +31,7 @@ SELECT * FROM read_csv('orders.csv')
 SELECT x FROM (VALUES (1), (2)) AS t(x)
 
 -- name: rollup
--- expect: Unsupported 1:57
+-- expect: Unsupported 1:58
 SELECT status, sum(amount) AS total FROM orders GROUP BY ROLLUP (status)
 
 -- name: group_by_all
@@ -38,7 +39,7 @@ SELECT status, sum(amount) AS total FROM orders GROUP BY ROLLUP (status)
 SELECT status, sum(amount) AS total FROM orders GROUP BY ALL
 
 -- name: named_window
--- expect: Unsupported 1:32
+-- expect: Unsupported 1:54
 SELECT id, sum(amount) OVER w AS running FROM orders WINDOW w AS (ORDER BY day)
 
 -- name: unknown_function
@@ -54,7 +55,7 @@ SELECT id FROM orders TABLESAMPLE 10 PERCENT
 SELECT * REPLACE (amount * 2 AS amount) FROM orders
 
 -- name: union_by_name
--- expect: Unsupported 1:1
+-- expect: Unsupported 1:28
 SELECT id, day FROM orders UNION BY NAME SELECT day, id FROM events
 
 -- name: whole_row_as_a_value
@@ -79,7 +80,7 @@ SELECT id FROM customers
 SELECT o.id, c.id FROM orders o JOIN customers c ON c.id = o.customer_id
 
 -- name: syntax_error
--- expect: Unsupported 1:17
+-- expect: Unsupported 1:24
 SELECT id FROM (orders WHERE
 
 -- name: unknown_table
@@ -100,11 +101,11 @@ SELECT
 SELECT amount FROM orders o JOIN refunds r ON r.order_id = o.id
 
 -- name: cte_out_of_scope
--- expect: Unresolved 1:69
+-- expect: Unresolved 1:78
 SELECT a.id FROM (WITH t AS (SELECT id FROM orders) SELECT id FROM t) a JOIN t ON t.id = a.id
 
 -- name: sibling_subquery_not_visible
--- expect: Unresolved 1:88
+-- expect: Unresolved 1:86
 SELECT a.id FROM (SELECT id FROM orders) a JOIN (SELECT id FROM customers WHERE id > a.id) b ON b.id = a.id
 
 -- name: alias_used_before_it_is_defined
@@ -112,5 +113,5 @@ SELECT a.id FROM (SELECT id FROM orders) a JOIN (SELECT id FROM customers WHERE 
 SELECT later + 1 AS early, id AS later FROM orders
 
 -- name: union_of_different_widths
--- expect: Unresolved 1:1
+-- expect: Unresolved 1:28
 SELECT id, day FROM orders UNION ALL SELECT id FROM events

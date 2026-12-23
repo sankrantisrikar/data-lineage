@@ -66,6 +66,13 @@ class QueryLineage:
 
 def analyse(sql: str, catalogue: Catalogue, name: str = "query") -> QueryLineage:
     """Lineage of every output column, or a LineageError that says why not and where."""
+    try:
+        return _analyse(sql, catalogue, name)
+    except RecursionError:
+        raise Unsupported("this query is nested too deeply", 1, 1) from None
+
+
+def _analyse(sql: str, catalogue: Catalogue, name: str) -> QueryLineage:
     text = None
     try:
         text = SqlText(sql)

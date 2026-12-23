@@ -25,8 +25,3 @@ def test_up_and_down_agree():
     for low in (A, B, C, D):
         for high, kind in graph.downstream(low).items():
             assert graph.upstream(high)[low] == kind
-
-
-def test_path_edges_leave_out_other_branches():
-    used, unused = Edge(A, B, VALUE), Edge(A, C, VALUE)
-    assert Graph([used, unused]).path_edges(B) == [used]

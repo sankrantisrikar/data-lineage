@@ -84,6 +84,16 @@ def test_three_tables_joined_with_one_using_name():
     assert sources(sql, "day") == {"orders.day": "value", "refunds.day": "value", "events.day": "value"}
 
 
+def test_gaps_that_the_mutation_check_found_in_the_labels():
+    """Planted bugs got past the labels here. Running the queries caught them."""
+    right = "SELECT customer_id FROM orders RIGHT JOIN events USING (customer_id)"
+    assert sources(right, "customer_id") == {"events.customer_id": "value", "orders.customer_id": "filter"}
+    counted = "WITH paid AS (SELECT id FROM orders WHERE status = 'a') SELECT count(*) AS n FROM paid"
+    assert sources(counted, "n") == {"orders.status": "filter"}
+    semi = "SELECT * FROM customers SEMI JOIN orders ON orders.customer_id = customers.id"
+    assert analyse(semi, TABLES).columns == TABLES["customers"]
+
+
 def test_nested_brackets_and_comments():
     sql = """SELECT /* amount */ ((id)) AS x -- status
              FROM (((SELECT id FROM orders)))"""
@@ -96,6 +106,13 @@ def test_broken_text_gives_a_clean_refusal(sql):
     with pytest.raises((Unsupported, Unresolved)) as caught:
         analyse(sql, TABLES)
     assert caught.value.line >= 1 and caught.value.column >= 1
+
+
+@pytest.mark.parametrize("expression", ["abs(" * 3000 + "id" + ")" * 3000, "id" + " + id" * 5000],
+                         ids=["nested calls", "long sum"])
+def test_a_very_deep_query_is_refused_not_a_crash(expression):
+    with pytest.raises(Unsupported):
+        analyse(f"SELECT {expression} AS x FROM orders", TABLES)
 
 
 def test_labelled_queries_are_valid_sql():

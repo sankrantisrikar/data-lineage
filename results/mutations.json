@@ -1,0 +1,66 @@
+{
+ "clean_copy_passes": true,
+ "bugs": 15,
+ "caught": {
+  "the right side of a UNION is ignored": {
+   "labels": true,
+   "running": true
+  },
+  "UNION and INTERSECT do not compare rows": {
+   "labels": true,
+   "running": true
+  },
+  "the right side of EXCEPT supplies values": {
+   "labels": true,
+   "running": false
+  },
+  "window keys are ignored": {
+   "labels": true,
+   "running": true
+  },
+  "ON conditions are ignored": {
+   "labels": true,
+   "running": true
+  },
+  "WHERE prefers the alias": {
+   "labels": true,
+   "running": true
+  },
+  "HAVING prefers the column": {
+   "labels": true,
+   "running": false
+  },
+  "a right join with USING takes the left column": {
+   "labels": false,
+   "running": true
+  },
+  "a full join with USING takes only the left column": {
+   "labels": true,
+   "running": true
+  },
+  "ORDER BY with LIMIT is ignored": {
+   "labels": true,
+   "running": true
+  },
+  "DISTINCT is ignored": {
+   "labels": true,
+   "running": true
+  },
+  "the rows of a subquery are ignored": {
+   "labels": true,
+   "running": true
+  },
+  "filters inside a CTE are lost": {
+   "labels": false,
+   "running": true
+  },
+  "a semi join leaves its columns visible": {
+   "labels": false,
+   "running": true
+  },
+  "a filter on the path counts as a value": {
+   "labels": true,
+   "running": false
+  }
+ }
+}

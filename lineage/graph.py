@@ -59,11 +59,6 @@ class Graph:
         by_any = _walk(start, edges, other_end, value_only=False)
         return {node: VALUE if node in by_value else FILTER for node in by_any}
 
-    def path_edges(self, start: Node) -> list[Edge]:
-        """The edges on any path that ends at `start`."""
-        reached = {start, *self.upstream(start)}
-        return [edge for edge in self.edges if edge.target in reached]
-
 
 def _walk(start: Node, edges: dict[Node, list[Edge]], other_end, value_only: bool) -> set[Node]:
     seen: set[Node] = set()

@@ -97,3 +97,13 @@ Compared with **blame the nearest failing table** (walk upstream from the alert,
 Python, sqlglot and DuckDB. The server is the standard library's and the page is plain HTML, CSS and JavaScript. The browser only draws.
 
 Out of scope: other dialects, lineage from query logs, stored procedures, scheduling, and any claim of full SQL support.
+
+## 11. What changed after the design
+
+- **Finding the cause.** The planned score (section 9) lost to the simpler rule, with guessed and then with measured rates. The app now starts from the tables where failures begin and uses the score only to order suspects. All three versions are in [benchmarks.md](benchmarks.md#three-versions).
+- **Failed builds need their own edges.** If a source column is renamed, a model that reads it does not run, and all its rows stay old. The lineage of the SQL does not contain that, so edges from everything the model reads to all its rows are added while the model fails.
+- **Positions of refusals.** Nine expected positions in `fixtures/refused.sql` were corrected after the first run: they were miscounted, or pointed at the start of the query and not at the word at fault. The lineage labels were not changed.
+- **`DECIMAL(15, 4)`** was refused at first, because its numbers are a node type that was not on the allow-list. TPC-DS showed it. The guard worked as intended, and the type was added.
+- **Unused CTEs.** The engine refused some generated queries that DuckDB accepted. DuckDB does not check a CTE that nothing reads, and those were invalid. The engine still refuses them, and the generator no longer writes them.
+- **Two outputs with one name** are refused, because DuckDB renames the second one (`id_1`) in some places and not in others.
+- **The page** shows failures on source tables only. The benchmark also breaks the models.

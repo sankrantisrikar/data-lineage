@@ -1,12 +1,12 @@
 {
  "about": {
-  "date": "2026-12-23T21:39:06+00:00",
-  "commit": "0fbabc5 with uncommitted changes",
+  "date": "2026-12-23T21:57:27+00:00",
+  "commit": "10ef261",
   "machine": "Darwin arm64, 10 cores",
   "python": "3.13.5",
   "sqlglot": "30.41.0",
   "duckdb": "2.0.1",
-  "load_average_at_end": 5.2
+  "load_average_at_end": 3.8
  },
  "queries": 51,
  "outputs": 110,

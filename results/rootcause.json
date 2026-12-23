@@ -1,12 +1,12 @@
 {
  "about": {
-  "date": "2026-12-23T21:43:09+00:00",
-  "commit": "738f6bc with uncommitted changes",
+  "date": "2026-12-23T22:00:05+00:00",
+  "commit": "10ef261",
   "machine": "Darwin arm64, 10 cores",
   "python": "3.13.5",
   "sqlglot": "30.41.0",
   "duckdb": "2.0.1",
-  "load_average_at_end": 6.7
+  "load_average_at_end": 4.9
  },
  "faults": 192,
  "cases": 384,
@@ -68,55 +68,55 @@
   },
   "plus an unrelated fault": {
    "ranking": {
-    "first": 0.8071895424836601,
+    "first": 0.7973856209150327,
     "first_95": [
-     0.761437908496732,
-     0.8496732026143791
+     0.7516339869281046,
+     0.8398692810457516
     ],
     "ranking_better": 0,
     "ranking_worse": 0,
     "p": 1.0,
-    "in_first_three": 0.9313725490196079
+    "in_first_three": 0.9281045751633987
    },
    "score only": {
-    "first": 0.7173202614379085,
+    "first": 0.6813725490196079,
     "first_95": [
-     0.6666666666666666,
-     0.7663398692810458
+     0.6290849673202614,
+     0.7336601307189542
     ],
-    "ranking_better": 45,
-    "ranking_worse": 17,
-    "p": 0.0004970915863810334
+    "ranking_better": 49,
+    "ranking_worse": 13,
+    "p": 4.8175233992660445e-06
    },
    "nearest": {
     "first": 0.3758169934640523,
     "first_95": [
-     0.3202614379084967,
+     0.32189542483660133,
      0.43137254901960786
     ],
-    "ranking_better": 152,
+    "ranking_better": 149,
     "ranking_worse": 18,
-    "p": 1.3078222531846096e-27
+    "p": 7.482437985622533e-27
    },
    "furthest": {
-    "first": 0.6683006535947712,
+    "first": 0.6666666666666666,
     "first_95": [
-     0.6209150326797386,
-     0.7140522875816994
+     0.6225490196078431,
+     0.7124183006535948
     ],
-    "ranking_better": 69,
-    "ranking_worse": 7,
-    "p": 6.417967005513454e-14
+    "ranking_better": 67,
+    "ranking_worse": 11,
+    "p": 6.11831045524052e-11
    },
    "furthest by column": {
-    "first": 0.7892156862745098,
+    "first": 0.7875816993464052,
     "first_95": [
-     0.7467320261437909,
-     0.8316993464052288
+     0.7450980392156863,
+     0.8284313725490197
     ],
-    "ranking_better": 18,
-    "ranking_worse": 7,
-    "p": 0.043285250663757324
+    "ranking_better": 17,
+    "ranking_worse": 11,
+    "p": 0.34492845088243484
    }
   },
   "40% of tables unchecked": {
@@ -129,27 +129,27 @@
     "ranking_better": 0,
     "ranking_worse": 0,
     "p": 1.0,
-    "in_first_three": 0.9411764705882353
+    "in_first_three": 0.9477124183006536
    },
    "score only": {
-    "first": 0.7175925925925927,
+    "first": 0.7246732026143791,
     "first_95": [
-     0.6726579520697168,
-     0.7606209150326797
+     0.6802832244008714,
+     0.769880174291939
     ],
-    "ranking_better": 34,
-    "ranking_worse": 51,
-    "p": 0.08205429958748713
+    "ranking_better": 32,
+    "ranking_worse": 50,
+    "p": 0.05980833833431617
    },
    "nearest": {
-    "first": 0.5,
+    "first": 0.5065359477124183,
     "first_95": [
-     0.4411764705882353,
-     0.5555555555555556
+     0.45098039215686275,
+     0.5588235294117647
     ],
-    "ranking_better": 62,
+    "ranking_better": 60,
     "ranking_worse": 0,
-    "p": 4.336808689942018e-19
+    "p": 1.734723475976807e-18
    },
    "furthest": {
     "first": 0.7026143790849673,
@@ -177,52 +177,52 @@
     "first": 0.5947712418300654,
     "first_95": [
      0.5392156862745098,
-     0.6535947712418301
+     0.6503267973856209
     ],
     "ranking_better": 0,
     "ranking_worse": 0,
     "p": 1.0,
-    "in_first_three": 0.8660130718954249
+    "in_first_three": 0.8594771241830066
    },
    "score only": {
-    "first": 0.5972222222222222,
+    "first": 0.5863289760348583,
     "first_95": [
-     0.5460239651416122,
-     0.6446078431372549
+     0.5356753812636166,
+     0.6350762527233116
     ],
-    "ranking_better": 45,
-    "ranking_worse": 60,
-    "p": 0.17156469715424208
+    "ranking_better": 43,
+    "ranking_worse": 53,
+    "p": 0.3583976321916262
    },
    "nearest": {
-    "first": 0.3741830065359477,
+    "first": 0.380718954248366,
     "first_95": [
-     0.3202614379084967,
-     0.43137254901960786
+     0.3284313725490196,
+     0.4362745098039216
     ],
-    "ranking_better": 78,
-    "ranking_worse": 9,
-    "p": 7.467088418731596e-15
+    "ranking_better": 75,
+    "ranking_worse": 8,
+    "p": 9.099722954884666e-15
    },
    "furthest": {
-    "first": 0.5147058823529411,
+    "first": 0.511437908496732,
     "first_95": [
-     0.46078431372549017,
-     0.5669934640522876
+     0.45588235294117646,
+     0.5620915032679739
     ],
-    "ranking_better": 37,
-    "ranking_worse": 3,
-    "p": 1.946500560734421e-08
+    "ranking_better": 39,
+    "ranking_worse": 5,
+    "p": 1.4051624930289108e-07
    },
    "furthest by column": {
-    "first": 0.5898692810457516,
+    "first": 0.5915032679738562,
     "first_95": [
-     0.5326797385620915,
+     0.5343137254901961,
      0.6470588235294118
     ],
-    "ranking_better": 6,
-    "ranking_worse": 3,
-    "p": 0.5078125
+    "ranking_better": 7,
+    "ranking_worse": 5,
+    "p": 0.7744140625
    }
   }
  },
@@ -234,8 +234,8 @@
    "reached_a_report": 31,
    "ranking_first": {
     "one fault": 1.0,
-    "plus an unrelated fault": 0.9354838709677419,
-    "40% of tables unchecked": 0.4838709677419355,
+    "plus an unrelated fault": 0.8709677419354839,
+    "40% of tables unchecked": 0.5483870967741935,
     "both": 0.45161290322580644
    }
   },
@@ -247,8 +247,8 @@
    "ranking_first": {
     "one fault": 1.0,
     "plus an unrelated fault": 0.84375,
-    "40% of tables unchecked": 0.59375,
-    "both": 0.5
+    "40% of tables unchecked": 0.65625,
+    "both": 0.5625
    }
   },
   "not_rebuilt": {
@@ -271,7 +271,7 @@
    "ranking_first": {
     "one fault": 1.0,
     "plus an unrelated fault": 0.8,
-    "40% of tables unchecked": 0.7545454545454545,
+    "40% of tables unchecked": 0.7454545454545455,
     "both": 0.6363636363636364
    }
   },
@@ -283,8 +283,8 @@
    "ranking_first": {
     "one fault": 1.0,
     "plus an unrelated fault": 0.7083333333333334,
-    "40% of tables unchecked": 0.75,
-    "both": 0.625
+    "40% of tables unchecked": 0.7083333333333334,
+    "both": 0.5833333333333334
    }
   },
   "repeated_rows": {
@@ -295,8 +295,8 @@
    "ranking_first": {
     "one fault": 1.0,
     "plus an unrelated fault": 0.9375,
-    "40% of tables unchecked": 0.71875,
-    "both": 0.6875
+    "40% of tables unchecked": 0.65625,
+    "both": 0.625
    }
   },
   "stale": {
@@ -318,9 +318,9 @@
    "reached_a_report": 62,
    "ranking_first": {
     "one fault": 1.0,
-    "plus an unrelated fault": 0.7741935483870968,
+    "plus an unrelated fault": 0.7580645161290323,
     "40% of tables unchecked": 0.8064516129032258,
-    "both": 0.6290322580645161
+    "both": 0.6451612903225806
    }
   }
  },
@@ -332,7 +332,7 @@
  "blamed_wrongly_with_one_fault": {
   "not_rebuilt": 3
  },
- "minutes": 0.8,
+ "minutes": 0.4,
  "all_cases": [
   {
    "fault": "raw_orders: half of the rows are missing",
@@ -342,7 +342,7 @@
    "failed_checks": 18,
    "noticed_at_fault": true,
    "alert": "channel_conversion.percent_buying average",
-   "second_fault": "raw_refunds.refunded_on: four values in ten are empty",
+   "second_fault": "raw_payments.paid_on: four values in ten are empty",
    "unchecked": [
     "orders_clean",
     "raw_customers",
@@ -397,10 +397,10 @@
    "second_fault": "country_sales.country: four values in ten are empty",
    "unchecked": [
     "order_totals",
+    "payments_by_order",
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -450,10 +450,10 @@
    "second_fault": "raw_products.category: every text value changed to upper case",
    "unchecked": [
     "order_lines",
-    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_payments"
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -505,11 +505,11 @@
     "customer_value",
     "order_lines",
     "order_totals",
-    "payments_by_order",
     "raw_order_items",
     "raw_orders",
-    "raw_payments",
-    "raw_products"
+    "raw_products",
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -559,8 +559,8 @@
    "second_fault": "raw_products: half of the rows are missing",
    "unchecked": [
     "orders_clean",
-    "raw_payments",
-    "raw_products"
+    "raw_products",
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -607,14 +607,14 @@
    "failed_checks": 12,
    "noticed_at_fault": true,
    "alert": "daily_sales.* row count",
-   "second_fault": "raw_payments.payment_id: the column was renamed",
+   "second_fault": "raw_refunds.order_id: the column was renamed",
    "unchecked": [
     "order_lines",
     "order_totals",
     "orders_clean",
+    "payments_by_order",
     "raw_order_items",
-    "raw_products",
-    "refunds_by_order"
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -629,7 +629,7 @@
      "score only": 1.0,
      "nearest": 0.0,
      "furthest": 0.5,
-     "furthest by column": 1.0
+     "furthest by column": 0.5
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
@@ -641,9 +641,9 @@
     "both": {
      "ranking": 1.0,
      "score only": 1.0,
-     "nearest": 0.5,
+     "nearest": 0.0,
      "furthest": 0.5,
-     "furthest by column": 1.0
+     "furthest by column": 0.5
     }
    },
    "place": {
@@ -666,7 +666,7 @@
     "customer_value",
     "orders_clean",
     "raw_orders",
-    "raw_payments"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -765,7 +765,7 @@
    "failed_checks": 5,
    "noticed_at_fault": true,
    "alert": "daily_sales.* freshness",
-   "second_fault": "raw_payments.payment_id: the column was renamed",
+   "second_fault": "raw_refunds.order_id: the column was renamed",
    "unchecked": [
     "order_lines",
     "order_totals",
@@ -781,11 +781,11 @@
      "furthest by column": 1.0
     },
     "plus an unrelated fault": {
-     "ranking": 1.0,
+     "ranking": 0.0,
      "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.5,
-     "furthest by column": 1.0
+     "furthest by column": 0.5
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
@@ -795,18 +795,18 @@
      "furthest by column": 1.0
     },
     "both": {
-     "ranking": 1.0,
+     "ranking": 0.0,
      "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.5,
-     "furthest by column": 1.0
+     "furthest by column": 0.5
     }
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 1,
+    "plus an unrelated fault": 2,
     "40% of tables unchecked": 1,
-    "both": 1
+    "both": 2
    }
   },
   {
@@ -822,9 +822,9 @@
     "customer_value",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
     "raw_order_items",
-    "raw_products"
+    "raw_products",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -929,10 +929,10 @@
    "second_fault": "customer_value.lifetime: four values in ten are empty",
    "unchecked": [
     "customer_value",
-    "payments_by_order",
     "raw_order_items",
+    "raw_payments",
     "raw_products",
-    "raw_refunds"
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -979,11 +979,11 @@
    "failed_checks": 5,
    "noticed_at_fault": true,
    "alert": "daily_sales.* freshness",
-   "second_fault": "raw_refunds: four rows in ten arrive twice",
+   "second_fault": "raw_payments.order_id: the column was renamed",
    "unchecked": [
     "payments_by_order",
     "raw_orders",
-    "raw_refunds",
+    "raw_payments",
     "refunds_by_order"
    ],
    "credit": {
@@ -1033,9 +1033,9 @@
    "alert": "daily_sales.* freshness",
    "second_fault": "country_sales.repeat_share: values are 100 times too large",
    "unchecked": [
+    "payments_by_order",
     "raw_orders",
-    "raw_payments",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -1082,13 +1082,13 @@
    "failed_checks": 6,
    "noticed_at_fault": true,
    "alert": "daily_sales.week_average average",
-   "second_fault": "raw_refunds: four rows in ten arrive twice",
+   "second_fault": "raw_payments.order_id: the column was renamed",
    "unchecked": [
     "customer_value",
     "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_refunds"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -1186,16 +1186,16 @@
    "failed_checks": 6,
    "noticed_at_fault": true,
    "alert": "daily_sales.* freshness",
-   "second_fault": "raw_payments.amount: values are 100 times too large",
+   "second_fault": "raw_refunds.refunded_on: the column was renamed",
    "unchecked": [
     "customer_value",
     "order_lines",
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_payments",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_refunds",
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -1210,7 +1210,7 @@
      "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.5,
-     "furthest by column": 1.0
+     "furthest by column": 0.5
     },
     "40% of tables unchecked": {
      "ranking": 0.0,
@@ -1231,7 +1231,7 @@
     "one fault": 1,
     "plus an unrelated fault": 1,
     "40% of tables unchecked": 4,
-    "both": 8
+    "both": 4
    }
   },
   {
@@ -1301,7 +1301,7 @@
     "orders_clean",
     "payments_by_order",
     "raw_customers",
-    "raw_payments",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -1457,9 +1457,9 @@
    "unchecked": [
     "customer_value",
     "orders_clean",
+    "payments_by_order",
     "raw_order_items",
-    "raw_payments",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -1510,7 +1510,7 @@
    "unchecked": [
     "customer_value",
     "raw_customers",
-    "raw_refunds"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -1561,10 +1561,10 @@
    "unchecked": [
     "customer_value",
     "order_lines",
+    "payments_by_order",
     "raw_customers",
-    "raw_payments",
     "raw_products",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -1616,8 +1616,8 @@
     "orders_clean",
     "payments_by_order",
     "raw_customers",
+    "raw_payments",
     "raw_products",
-    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -1722,10 +1722,10 @@
     "order_lines",
     "order_totals",
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
     "raw_order_items",
-    "raw_orders",
-    "refunds_by_order"
+    "raw_orders"
    ],
    "credit": {
     "one fault": {
@@ -1777,7 +1777,7 @@
     "customer_value",
     "orders_clean",
     "raw_orders",
-    "raw_refunds"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -1827,8 +1827,8 @@
    "second_fault": "unpaid_orders.owed: four values in ten are empty",
    "unchecked": [
     "order_totals",
-    "payments_by_order",
-    "raw_products"
+    "raw_products",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -1936,7 +1936,7 @@
     "orders_clean",
     "payments_by_order",
     "raw_orders",
-    "raw_payments",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -2036,13 +2036,13 @@
    "failed_checks": 15,
    "noticed_at_fault": true,
    "alert": "daily_sales.margin average",
-   "second_fault": "raw_payments: half of the rows are missing",
+   "second_fault": "payments_by_order: yesterday's copy was never replaced",
    "unchecked": [
     "order_totals",
+    "payments_by_order",
     "raw_order_items",
     "raw_orders",
-    "raw_refunds",
-    "refunds_by_order"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -2054,10 +2054,10 @@
     },
     "plus an unrelated fault": {
      "ranking": 1.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 0.0,
-     "furthest": 0.5,
-     "furthest by column": 0.5
+     "furthest": 1.0,
+     "furthest by column": 1.0
     },
     "40% of tables unchecked": {
      "ranking": 0.0,
@@ -2078,7 +2078,7 @@
     "one fault": 1,
     "plus an unrelated fault": 1,
     "40% of tables unchecked": 2,
-    "both": 3
+    "both": 2
    }
   },
   {
@@ -2093,10 +2093,10 @@
    "unchecked": [
     "customer_value",
     "orders_clean",
-    "payments_by_order",
     "raw_order_items",
-    "raw_refunds",
-    "raw_visits"
+    "raw_payments",
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -2143,10 +2143,10 @@
    "failed_checks": 21,
    "noticed_at_fault": true,
    "alert": "category_sales.revenue average",
-   "second_fault": "refunds_by_order.refunded: values are 100 times too large",
+   "second_fault": "payments_by_order.paid: values are 100 times too large",
    "unchecked": [
     "orders_clean",
-    "raw_refunds"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -2198,9 +2198,9 @@
     "customer_value",
     "order_lines",
     "orders_clean",
-    "payments_by_order",
     "raw_orders",
-    "raw_refunds"
+    "raw_payments",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -2251,8 +2251,8 @@
    "unchecked": [
     "order_lines",
     "order_totals",
-    "payments_by_order",
-    "raw_order_items"
+    "raw_order_items",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -2299,10 +2299,10 @@
    "failed_checks": 4,
    "noticed_at_fault": true,
    "alert": "daily_sales.* freshness",
-   "second_fault": "raw_payments.state: every text value changed to upper case",
+   "second_fault": "raw_payments: no new rows for three days",
    "unchecked": [
-    "raw_payments",
     "raw_products",
+    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -2463,10 +2463,10 @@
    "alert": "daily_sales.* freshness",
    "second_fault": "orders_clean.customer_id: four values in ten are empty",
    "unchecked": [
+    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_products",
-    "refunds_by_order"
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -2571,7 +2571,7 @@
    "unchecked": [
     "customer_value",
     "raw_orders",
-    "raw_refunds"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -2618,14 +2618,14 @@
    "failed_checks": 21,
    "noticed_at_fault": true,
    "alert": "daily_sales.week_average average",
-   "second_fault": "raw_payments.state: the column was renamed",
+   "second_fault": "raw_payments: four rows in ten arrive twice",
    "unchecked": [
     "customer_value",
     "order_lines",
     "order_totals",
     "payments_by_order",
     "raw_order_items",
-    "raw_refunds",
+    "raw_payments",
     "refunds_by_order"
    ],
    "credit": {
@@ -2676,11 +2676,11 @@
    "second_fault": "raw_orders.channel: every text value changed to upper case",
    "unchecked": [
     "customer_value",
-    "payments_by_order",
     "raw_customers",
     "raw_payments",
     "raw_products",
-    "raw_refunds"
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -2730,8 +2730,8 @@
    "second_fault": "order_totals.gross: four values in ten are empty",
    "unchecked": [
     "customer_value",
-    "payments_by_order",
-    "raw_orders"
+    "raw_orders",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -2838,10 +2838,10 @@
     "customer_value",
     "order_lines",
     "orders_clean",
+    "payments_by_order",
     "raw_orders",
-    "raw_payments",
     "raw_products",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -2891,9 +2891,9 @@
    "second_fault": "order_totals.ordered_on: four values in ten are empty",
    "unchecked": [
     "order_totals",
+    "payments_by_order",
     "raw_customers",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -2945,11 +2945,11 @@
     "customer_value",
     "order_lines",
     "order_totals",
+    "payments_by_order",
     "raw_order_items",
     "raw_payments",
     "raw_refunds",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -3001,7 +3001,7 @@
     "orders_clean",
     "raw_customers",
     "raw_order_items",
-    "raw_refunds",
+    "raw_payments",
     "raw_visits"
    ],
    "credit": {
@@ -3049,7 +3049,7 @@
    "failed_checks": 5,
    "noticed_at_fault": true,
    "alert": "daily_sales.* freshness",
-   "second_fault": "raw_payments.payment_id: four values in ten are empty",
+   "second_fault": "raw_refunds.order_id: four values in ten are empty",
    "unchecked": [
     "customer_value",
     "order_totals",
@@ -3065,11 +3065,11 @@
      "furthest by column": 1.0
     },
     "plus an unrelated fault": {
-     "ranking": 1.0,
+     "ranking": 0.0,
      "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.5,
-     "furthest by column": 1.0
+     "furthest by column": 0.5
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
@@ -3079,18 +3079,18 @@
      "furthest by column": 1.0
     },
     "both": {
-     "ranking": 1.0,
+     "ranking": 0.0,
      "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.5,
-     "furthest by column": 1.0
+     "furthest by column": 0.5
     }
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 1,
+    "plus an unrelated fault": 2,
     "40% of tables unchecked": 1,
-    "both": 1
+    "both": 2
    }
   },
   {
@@ -3108,7 +3108,7 @@
     "orders_clean",
     "payments_by_order",
     "raw_order_items",
-    "raw_refunds",
+    "raw_payments",
     "refunds_by_order"
    ],
    "credit": {
@@ -3213,12 +3213,12 @@
     "customer_value",
     "order_lines",
     "orders_clean",
-    "payments_by_order",
     "raw_orders",
     "raw_payments",
     "raw_products",
     "raw_refunds",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -3271,8 +3271,8 @@
     "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_payments",
     "raw_products",
+    "raw_refunds",
     "raw_visits",
     "refunds_by_order"
    ],
@@ -3321,7 +3321,7 @@
    "failed_checks": 15,
    "noticed_at_fault": true,
    "alert": "daily_sales.week_average average",
-   "second_fault": "raw_payments.paid_on: four values in ten are empty",
+   "second_fault": "raw_payments.payment_id: four values in ten are empty",
    "unchecked": [
     "raw_customers",
     "raw_order_items"
@@ -3375,7 +3375,7 @@
    "unchecked": [
     "order_totals",
     "raw_customers",
-    "raw_payments"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -3422,14 +3422,14 @@
    "failed_checks": 22,
    "noticed_at_fault": true,
    "alert": "category_sales.units average",
-   "second_fault": "raw_payments.state: four values in ten are empty",
+   "second_fault": "raw_payments: half of the rows are missing",
    "unchecked": [
     "order_lines",
     "orders_clean",
+    "payments_by_order",
     "raw_order_items",
-    "raw_products",
-    "raw_refunds",
-    "refunds_by_order"
+    "raw_payments",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -3478,10 +3478,10 @@
    "alert": "category_sales.revenue average",
    "second_fault": "order_totals.customer_id: four values in ten are empty",
    "unchecked": [
+    "payments_by_order",
     "raw_orders",
-    "raw_payments",
     "raw_products",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -3528,14 +3528,14 @@
    "failed_checks": 4,
    "noticed_at_fault": true,
    "alert": "daily_sales.* freshness",
-   "second_fault": "payments_by_order.paid: four values in ten are empty",
+   "second_fault": "refunds_by_order.refunded: four values in ten are empty",
    "unchecked": [
     "order_lines",
     "orders_clean",
     "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_refunds"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -3547,7 +3547,7 @@
     },
     "plus an unrelated fault": {
      "ranking": 1.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.5,
      "furthest by column": 1.0
@@ -3561,7 +3561,7 @@
     },
     "both": {
      "ranking": 1.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.5,
      "furthest by column": 1.0
@@ -3637,15 +3637,15 @@
    "failed_checks": 7,
    "noticed_at_fault": true,
    "alert": "category_sales.revenue average",
-   "second_fault": "raw_payments.state: four values in ten are empty",
+   "second_fault": "raw_payments: half of the rows are missing",
    "unchecked": [
     "customer_value",
-    "payments_by_order",
     "raw_customers",
     "raw_order_items",
     "raw_orders",
     "raw_payments",
-    "raw_refunds"
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -3695,11 +3695,11 @@
    "second_fault": "raw_customers: four rows in ten arrive twice",
    "unchecked": [
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_refunds",
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -3750,9 +3750,9 @@
    "unchecked": [
     "customer_value",
     "order_lines",
-    "payments_by_order",
+    "raw_payments",
     "raw_products",
-    "raw_refunds"
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -3852,9 +3852,9 @@
    "alert": "category_sales.category known values",
    "second_fault": "raw_orders.ordered_on: the column was renamed",
    "unchecked": [
-    "raw_payments",
+    "payments_by_order",
     "raw_products",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -3905,12 +3905,12 @@
    "unchecked": [
     "order_lines",
     "order_totals",
-    "payments_by_order",
     "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_payments",
-    "raw_products"
+    "raw_products",
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -4006,7 +4006,7 @@
    "failed_checks": 5,
    "noticed_at_fault": true,
    "alert": "daily_sales.margin average",
-   "second_fault": "raw_payments.amount: the column was renamed",
+   "second_fault": "raw_refunds.refunded_on: four values in ten are empty",
    "unchecked": [
     "customer_value",
     "order_totals",
@@ -4025,7 +4025,7 @@
      "score only": 1.0,
      "nearest": 0.0,
      "furthest": 0.5,
-     "furthest by column": 0.5
+     "furthest by column": 1.0
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
@@ -4039,7 +4039,7 @@
      "score only": 1.0,
      "nearest": 0.0,
      "furthest": 0.5,
-     "furthest by column": 0.5
+     "furthest by column": 1.0
     }
    },
    "place": {
@@ -4063,7 +4063,7 @@
     "orders_clean",
     "raw_order_items",
     "raw_orders",
-    "raw_refunds"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -4112,8 +4112,8 @@
    "alert": "daily_sales.* freshness",
    "second_fault": "raw_visits: half of the rows are missing",
    "unchecked": [
+    "raw_payments",
     "raw_products",
-    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -4163,7 +4163,7 @@
    "alert": "daily_sales.margin average",
    "second_fault": "daily_sales.revenue: values are 100 times too large",
    "unchecked": [
-    "raw_refunds",
+    "raw_payments",
     "raw_visits"
    ],
    "credit": {
@@ -4259,6 +4259,270 @@
    }
   },
   {
+   "fault": "raw_refunds: half of the rows are missing",
+   "kind": "lost_rows",
+   "table": "raw_refunds",
+   "seed": 31,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds: half of the rows are missing",
+   "kind": "lost_rows",
+   "table": "raw_refunds",
+   "seed": 32,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds: four rows in ten arrive twice",
+   "kind": "repeated_rows",
+   "table": "raw_refunds",
+   "seed": 31,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds: four rows in ten arrive twice",
+   "kind": "repeated_rows",
+   "table": "raw_refunds",
+   "seed": 32,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds: no new rows for three days",
+   "kind": "stale",
+   "table": "raw_refunds",
+   "seed": 31,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds: no new rows for three days",
+   "kind": "stale",
+   "table": "raw_refunds",
+   "seed": 32,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.order_id: four values in ten are empty",
+   "kind": "nulls",
+   "table": "raw_refunds",
+   "seed": 31,
+   "failed_checks": 4,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.order_id: four values in ten are empty",
+   "kind": "nulls",
+   "table": "raw_refunds",
+   "seed": 32,
+   "failed_checks": 4,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.order_id: the column was renamed",
+   "kind": "column_removed",
+   "table": "raw_refunds",
+   "seed": 31,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.order_id: the column was renamed",
+   "kind": "column_removed",
+   "table": "raw_refunds",
+   "seed": 32,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.amount: four values in ten are empty",
+   "kind": "nulls",
+   "table": "raw_refunds",
+   "seed": 31,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.amount: four values in ten are empty",
+   "kind": "nulls",
+   "table": "raw_refunds",
+   "seed": 32,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.amount: the column was renamed",
+   "kind": "column_removed",
+   "table": "raw_refunds",
+   "seed": 31,
+   "failed_checks": 3,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.amount: the column was renamed",
+   "kind": "column_removed",
+   "table": "raw_refunds",
+   "seed": 32,
+   "failed_checks": 3,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.amount: values are 100 times too large",
+   "kind": "wrong_unit",
+   "table": "raw_refunds",
+   "seed": 31,
+   "failed_checks": 10,
+   "noticed_at_fault": true,
+   "alert": "country_sales.revenue average",
+   "second_fault": "unpaid_orders: half of the rows are missing",
+   "unchecked": [
+    "customer_value",
+    "raw_products",
+    "refunds_by_order"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "both": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 1,
+    "both": 1
+   }
+  },
+  {
+   "fault": "raw_refunds.amount: values are 100 times too large",
+   "kind": "wrong_unit",
+   "table": "raw_refunds",
+   "seed": 32,
+   "failed_checks": 10,
+   "noticed_at_fault": true,
+   "alert": "daily_sales.revenue average",
+   "second_fault": "raw_customers.customer_id: four values in ten are empty",
+   "unchecked": [
+    "raw_products",
+    "raw_refunds",
+    "refunds_by_order"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 0.0,
+     "score only": 0.5,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    },
+    "both": {
+     "ranking": 0.0,
+     "score only": 0.5,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 2,
+    "both": 2
+   }
+  },
+  {
+   "fault": "raw_refunds.refunded_on: four values in ten are empty",
+   "kind": "nulls",
+   "table": "raw_refunds",
+   "seed": 31,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.refunded_on: four values in ten are empty",
+   "kind": "nulls",
+   "table": "raw_refunds",
+   "seed": 32,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.refunded_on: the column was renamed",
+   "kind": "column_removed",
+   "table": "raw_refunds",
+   "seed": 31,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_refunds.refunded_on: the column was renamed",
+   "kind": "column_removed",
+   "table": "raw_refunds",
+   "seed": 32,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
    "fault": "raw_payments: half of the rows are missing",
    "kind": "lost_rows",
    "table": "raw_payments",
@@ -4322,63 +4586,12 @@
    "unchecked": [
     "order_lines",
     "order_totals",
+    "payments_by_order",
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 0.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    },
-    "both": {
-     "ranking": 0.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 4,
-    "both": 4
-   }
-  },
-  {
-   "fault": "raw_payments: four rows in ten arrive twice",
-   "kind": "repeated_rows",
-   "table": "raw_payments",
-   "seed": 31,
-   "failed_checks": 4,
-   "noticed_at_fault": true,
-   "alert": "unpaid_orders.owed average",
-   "second_fault": "order_totals.order_id: four values in ten are empty",
-   "unchecked": [
-    "customer_value",
-    "raw_products",
-    "raw_refunds"
+    "raw_refunds",
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -4398,14 +4611,14 @@
     "40% of tables unchecked": {
      "ranking": 1.0,
      "score only": 0.0,
-     "nearest": 0.0,
+     "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
     },
     "both": {
      "ranking": 1.0,
      "score only": 0.0,
-     "nearest": 0.0,
+     "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
     }
@@ -4421,14 +4634,65 @@
    "fault": "raw_payments: four rows in ten arrive twice",
    "kind": "repeated_rows",
    "table": "raw_payments",
+   "seed": 31,
+   "failed_checks": 4,
+   "noticed_at_fault": true,
+   "alert": "unpaid_orders.owed average",
+   "second_fault": "order_totals.order_id: four values in ten are empty",
+   "unchecked": [
+    "customer_value",
+    "raw_payments",
+    "raw_products"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 0.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    },
+    "both": {
+     "ranking": 0.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 2,
+    "both": 2
+   }
+  },
+  {
+   "fault": "raw_payments: four rows in ten arrive twice",
+   "kind": "repeated_rows",
+   "table": "raw_payments",
    "seed": 32,
    "failed_checks": 4,
    "noticed_at_fault": true,
    "alert": "unpaid_orders.owed average",
    "second_fault": "country_sales: half of the rows are missing",
    "unchecked": [
-    "payments_by_order",
-    "raw_orders"
+    "raw_orders",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -4475,12 +4739,12 @@
    "failed_checks": 6,
    "noticed_at_fault": true,
    "alert": "unpaid_orders.owed average",
-   "second_fault": "daily_sales.revenue: values are 100 times too large",
+   "second_fault": "refunds_by_order.refunded: values are 100 times too large",
    "unchecked": [
-    "payments_by_order",
     "raw_orders",
     "raw_payments",
-    "raw_refunds"
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -4494,19 +4758,19 @@
      "ranking": 1.0,
      "score only": 1.0,
      "nearest": 0.0,
-     "furthest": 1.0,
+     "furthest": 0.5,
      "furthest by column": 1.0
     },
     "40% of tables unchecked": {
      "ranking": 0.0,
-     "score only": 0.5,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
     },
     "both": {
      "ranking": 0.0,
-     "score only": 0.5,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
@@ -4516,7 +4780,7 @@
     "one fault": 1,
     "plus an unrelated fault": 1,
     "40% of tables unchecked": 3,
-    "both": 3
+    "both": 2
    }
   },
   {
@@ -4672,11 +4936,11 @@
    "second_fault": "channel_conversion.visitors: values are 100 times too large",
    "unchecked": [
     "order_totals",
+    "payments_by_order",
     "raw_customers",
     "raw_orders",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -4695,15 +4959,15 @@
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
+     "score only": 0.0,
+     "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
     },
     "both": {
      "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
+     "score only": 0.0,
+     "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
     }
@@ -4726,9 +4990,9 @@
    "second_fault": "raw_orders.customer_id: four values in ten are empty",
    "unchecked": [
     "customer_value",
-    "payments_by_order",
-    "raw_payments",
-    "raw_visits"
+    "raw_refunds",
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -4746,25 +5010,25 @@
      "furthest by column": 1.0
     },
     "40% of tables unchecked": {
-     "ranking": 0.0,
+     "ranking": 1.0,
      "score only": 0.0,
      "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "furthest": 1.0,
+     "furthest by column": 1.0
     },
     "both": {
-     "ranking": 0.0,
-     "score only": 0.5,
+     "ranking": 1.0,
+     "score only": 1.0,
      "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "furthest": 0.5,
+     "furthest by column": 1.0
     }
    },
    "place": {
     "one fault": 1,
     "plus an unrelated fault": 1,
-    "40% of tables unchecked": 3,
-    "both": 3
+    "40% of tables unchecked": 1,
+    "both": 1
    }
   },
   {
@@ -4787,7 +5051,7 @@
    "second_fault": "raw_orders.ordered_on: four values in ten are empty",
    "unchecked": [
     "order_totals",
-    "raw_refunds"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -4805,25 +5069,25 @@
      "furthest by column": 1.0
     },
     "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 1.0,
+     "ranking": 0.0,
+     "score only": 0.0,
      "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
+     "furthest": 0.0,
+     "furthest by column": 0.0
     },
     "both": {
-     "ranking": 1.0,
-     "score only": 1.0,
+     "ranking": 0.0,
+     "score only": 0.0,
      "nearest": 0.0,
-     "furthest": 0.5,
-     "furthest by column": 1.0
+     "furthest": 0.0,
+     "furthest by column": 0.0
     }
    },
    "place": {
     "one fault": 1,
     "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
+    "40% of tables unchecked": 2,
+    "both": 2
    }
   },
   {
@@ -4836,9 +5100,9 @@
    "alert": "unpaid_orders.* row count",
    "second_fault": "unpaid_orders.owed: values are 100 times too large",
    "unchecked": [
+    "payments_by_order",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -4888,9 +5152,9 @@
    "second_fault": "unpaid_orders.order_id: four values in ten are empty",
    "unchecked": [
     "orders_clean",
+    "payments_by_order",
     "raw_orders",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -4909,15 +5173,15 @@
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
+     "score only": 1.0,
+     "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
     },
     "both": {
      "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
+     "score only": 1.0,
+     "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
     }
@@ -4953,7 +5217,7 @@
     "orders_clean",
     "payments_by_order",
     "raw_customers",
-    "raw_payments",
+    "raw_refunds",
     "raw_visits",
     "refunds_by_order"
    ],
@@ -4973,25 +5237,25 @@
      "furthest by column": 1.0
     },
     "40% of tables unchecked": {
-     "ranking": 0.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
     },
     "both": {
-     "ranking": 0.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
     }
    },
    "place": {
     "one fault": 1,
     "plus an unrelated fault": 1,
-    "40% of tables unchecked": 4,
-    "both": 4
+    "40% of tables unchecked": 1,
+    "both": 1
    }
   },
   {
@@ -5006,13 +5270,232 @@
    "unchecked": [
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
+    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
     "one fault": {
      "ranking": 1.0,
      "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "both": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 1,
+    "both": 1
+   }
+  },
+  {
+   "fault": "raw_payments.state: four values in ten are empty",
+   "kind": "nulls",
+   "table": "raw_payments",
+   "seed": 31,
+   "failed_checks": 5,
+   "noticed_at_fault": true,
+   "alert": "unpaid_orders.owed average",
+   "second_fault": "daily_sales: four rows in ten arrive twice",
+   "unchecked": [
+    "orders_clean",
+    "raw_orders",
+    "refunds_by_order"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "both": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 1,
+    "both": 1
+   }
+  },
+  {
+   "fault": "raw_payments.state: four values in ten are empty",
+   "kind": "nulls",
+   "table": "raw_payments",
+   "seed": 32,
+   "failed_checks": 5,
+   "noticed_at_fault": true,
+   "alert": "unpaid_orders.* row count",
+   "second_fault": "raw_products.unit_cost: the column was renamed",
+   "unchecked": [
+    "customer_value",
+    "order_totals",
+    "orders_clean",
+    "refunds_by_order"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 0.5,
+     "furthest by column": 0.5
+    },
+    "40% of tables unchecked": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "both": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 0.5,
+     "furthest by column": 0.5
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 1,
+    "both": 1
+   }
+  },
+  {
+   "fault": "raw_payments.state: the column was renamed",
+   "kind": "column_removed",
+   "table": "raw_payments",
+   "seed": 31,
+   "failed_checks": 3,
+   "noticed_at_fault": true,
+   "alert": "unpaid_orders.owed average",
+   "second_fault": "daily_sales.week_average: values are 100 times too large",
+   "unchecked": [
+    "customer_value",
+    "order_lines",
+    "payments_by_order",
+    "raw_order_items",
+    "raw_products",
+    "raw_refunds",
+    "refunds_by_order"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "both": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 1,
+    "both": 1
+   }
+  },
+  {
+   "fault": "raw_payments.state: the column was renamed",
+   "kind": "column_removed",
+   "table": "raw_payments",
+   "seed": 32,
+   "failed_checks": 2,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "raw_payments.state: every text value changed to upper case",
+   "kind": "renamed_values",
+   "table": "raw_payments",
+   "seed": 31,
+   "failed_checks": 6,
+   "noticed_at_fault": true,
+   "alert": "unpaid_orders.owed average",
+   "second_fault": "daily_sales.orders: values are 100 times too large",
+   "unchecked": [
+    "raw_orders",
+    "raw_payments",
+    "raw_products",
+    "raw_visits"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 1.0,
      "furthest by column": 1.0
@@ -5047,225 +5530,6 @@
    }
   },
   {
-   "fault": "raw_payments.state: four values in ten are empty",
-   "kind": "nulls",
-   "table": "raw_payments",
-   "seed": 31,
-   "failed_checks": 5,
-   "noticed_at_fault": true,
-   "alert": "unpaid_orders.owed average",
-   "second_fault": "daily_sales: four rows in ten arrive twice",
-   "unchecked": [
-    "orders_clean",
-    "payments_by_order",
-    "raw_orders"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
-   }
-  },
-  {
-   "fault": "raw_payments.state: four values in ten are empty",
-   "kind": "nulls",
-   "table": "raw_payments",
-   "seed": 32,
-   "failed_checks": 5,
-   "noticed_at_fault": true,
-   "alert": "unpaid_orders.* row count",
-   "second_fault": "raw_products.unit_cost: the column was renamed",
-   "unchecked": [
-    "customer_value",
-    "order_totals",
-    "orders_clean",
-    "payments_by_order"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 0.5,
-     "furthest by column": 0.5
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 0.5,
-     "furthest by column": 0.5
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
-   }
-  },
-  {
-   "fault": "raw_payments.state: the column was renamed",
-   "kind": "column_removed",
-   "table": "raw_payments",
-   "seed": 31,
-   "failed_checks": 3,
-   "noticed_at_fault": true,
-   "alert": "unpaid_orders.owed average",
-   "second_fault": "refunds_by_order.refunded: values are 100 times too large",
-   "unchecked": [
-    "customer_value",
-    "order_lines",
-    "payments_by_order",
-    "raw_order_items",
-    "raw_payments",
-    "raw_products",
-    "refunds_by_order"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 0.5,
-     "furthest by column": 1.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 0.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    },
-    "both": {
-     "ranking": 0.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 3,
-    "both": 5
-   }
-  },
-  {
-   "fault": "raw_payments.state: the column was renamed",
-   "kind": "column_removed",
-   "table": "raw_payments",
-   "seed": 32,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_payments.state: every text value changed to upper case",
-   "kind": "renamed_values",
-   "table": "raw_payments",
-   "seed": 31,
-   "failed_checks": 6,
-   "noticed_at_fault": true,
-   "alert": "unpaid_orders.owed average",
-   "second_fault": "daily_sales.orders: values are 100 times too large",
-   "unchecked": [
-    "raw_orders",
-    "raw_products",
-    "raw_refunds",
-    "raw_visits"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
-   }
-  },
-  {
    "fault": "raw_payments.state: every text value changed to upper case",
    "kind": "renamed_values",
    "table": "raw_payments",
@@ -5278,8 +5542,8 @@
     "order_lines",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
-    "raw_orders"
+    "raw_orders",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -5298,15 +5562,15 @@
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
      "furthest": 1.0,
      "furthest by column": 1.0
     },
     "both": {
      "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
      "furthest": 1.0,
      "furthest by column": 1.0
     }
@@ -5349,270 +5613,6 @@
    "fault": "raw_payments.paid_on: the column was renamed",
    "kind": "column_removed",
    "table": "raw_payments",
-   "seed": 32,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds: half of the rows are missing",
-   "kind": "lost_rows",
-   "table": "raw_refunds",
-   "seed": 31,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds: half of the rows are missing",
-   "kind": "lost_rows",
-   "table": "raw_refunds",
-   "seed": 32,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds: four rows in ten arrive twice",
-   "kind": "repeated_rows",
-   "table": "raw_refunds",
-   "seed": 31,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds: four rows in ten arrive twice",
-   "kind": "repeated_rows",
-   "table": "raw_refunds",
-   "seed": 32,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds: no new rows for three days",
-   "kind": "stale",
-   "table": "raw_refunds",
-   "seed": 31,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds: no new rows for three days",
-   "kind": "stale",
-   "table": "raw_refunds",
-   "seed": 32,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.order_id: four values in ten are empty",
-   "kind": "nulls",
-   "table": "raw_refunds",
-   "seed": 31,
-   "failed_checks": 4,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.order_id: four values in ten are empty",
-   "kind": "nulls",
-   "table": "raw_refunds",
-   "seed": 32,
-   "failed_checks": 4,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.order_id: the column was renamed",
-   "kind": "column_removed",
-   "table": "raw_refunds",
-   "seed": 31,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.order_id: the column was renamed",
-   "kind": "column_removed",
-   "table": "raw_refunds",
-   "seed": 32,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.amount: four values in ten are empty",
-   "kind": "nulls",
-   "table": "raw_refunds",
-   "seed": 31,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.amount: four values in ten are empty",
-   "kind": "nulls",
-   "table": "raw_refunds",
-   "seed": 32,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.amount: the column was renamed",
-   "kind": "column_removed",
-   "table": "raw_refunds",
-   "seed": 31,
-   "failed_checks": 3,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.amount: the column was renamed",
-   "kind": "column_removed",
-   "table": "raw_refunds",
-   "seed": 32,
-   "failed_checks": 3,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.amount: values are 100 times too large",
-   "kind": "wrong_unit",
-   "table": "raw_refunds",
-   "seed": 31,
-   "failed_checks": 10,
-   "noticed_at_fault": true,
-   "alert": "country_sales.revenue average",
-   "second_fault": "unpaid_orders: half of the rows are missing",
-   "unchecked": [
-    "customer_value",
-    "payments_by_order",
-    "raw_products"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
-   }
-  },
-  {
-   "fault": "raw_refunds.amount: values are 100 times too large",
-   "kind": "wrong_unit",
-   "table": "raw_refunds",
-   "seed": 32,
-   "failed_checks": 10,
-   "noticed_at_fault": true,
-   "alert": "daily_sales.revenue average",
-   "second_fault": "raw_customers.customer_id: four values in ten are empty",
-   "unchecked": [
-    "payments_by_order",
-    "raw_payments",
-    "raw_products"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
-   }
-  },
-  {
-   "fault": "raw_refunds.refunded_on: four values in ten are empty",
-   "kind": "nulls",
-   "table": "raw_refunds",
-   "seed": 31,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.refunded_on: four values in ten are empty",
-   "kind": "nulls",
-   "table": "raw_refunds",
-   "seed": 32,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.refunded_on: the column was renamed",
-   "kind": "column_removed",
-   "table": "raw_refunds",
-   "seed": 31,
-   "failed_checks": 2,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "raw_refunds.refunded_on: the column was renamed",
-   "kind": "column_removed",
-   "table": "raw_refunds",
    "seed": 32,
    "failed_checks": 2,
    "noticed_at_fault": true,
@@ -5632,8 +5632,8 @@
     "order_totals",
     "orders_clean",
     "raw_order_items",
+    "raw_payments",
     "raw_products",
-    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -5687,11 +5687,11 @@
     "order_lines",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
     "raw_orders",
     "raw_payments",
     "raw_refunds",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -5745,8 +5745,8 @@
     "raw_customers",
     "raw_order_items",
     "raw_orders",
+    "raw_payments",
     "raw_products",
-    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -5797,10 +5797,10 @@
    "second_fault": "raw_products.product_id: the column was renamed",
    "unchecked": [
     "order_lines",
-    "payments_by_order",
     "raw_order_items",
     "raw_orders",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -5847,11 +5847,11 @@
    "failed_checks": 5,
    "noticed_at_fault": true,
    "alert": "country_sales.revenue average",
-   "second_fault": "raw_payments.state: every text value changed to upper case",
+   "second_fault": "raw_payments: no new rows for three days",
    "unchecked": [
     "customer_value",
     "order_totals",
-    "raw_refunds"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -5898,12 +5898,12 @@
    "failed_checks": 4,
    "noticed_at_fault": true,
    "alert": "country_sales.customers average",
-   "second_fault": "raw_refunds: half of the rows are missing",
+   "second_fault": "raw_payments.order_id: four values in ten are empty",
    "unchecked": [
     "order_totals",
+    "payments_by_order",
     "raw_orders",
-    "raw_refunds",
-    "refunds_by_order"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -5914,8 +5914,8 @@
      "furthest by column": 1.0
     },
     "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
+     "ranking": 0.0,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.5,
      "furthest by column": 0.5
@@ -5929,7 +5929,7 @@
     },
     "both": {
      "ranking": 1.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 1.0,
      "furthest by column": 1.0
@@ -5937,7 +5937,7 @@
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 1,
+    "plus an unrelated fault": 2,
     "40% of tables unchecked": 1,
     "both": 1
    }
@@ -5972,8 +5972,8 @@
    "unchecked": [
     "customer_value",
     "order_totals",
-    "payments_by_order",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -6020,14 +6020,14 @@
    "failed_checks": 6,
    "noticed_at_fault": true,
    "alert": "country_sales.revenue average",
-   "second_fault": "raw_refunds.refunded_on: the column was renamed",
+   "second_fault": "raw_payments.paid_on: the column was renamed",
    "unchecked": [
     "order_lines",
+    "payments_by_order",
     "raw_order_items",
-    "raw_payments",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_refunds",
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -6095,9 +6095,9 @@
    "second_fault": "raw_orders.status: four values in ten are empty",
    "unchecked": [
     "customer_value",
-    "payments_by_order",
     "raw_order_items",
-    "raw_refunds"
+    "raw_payments",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -6147,8 +6147,8 @@
    "second_fault": "customer_value.lifetime: values are 100 times too large",
    "unchecked": [
     "order_lines",
-    "raw_products",
-    "raw_refunds"
+    "raw_payments",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -6235,8 +6235,8 @@
    "unchecked": [
     "customer_value",
     "orders_clean",
-    "raw_payments",
-    "refunds_by_order"
+    "payments_by_order",
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -6289,8 +6289,8 @@
     "orders_clean",
     "raw_customers",
     "raw_orders",
+    "raw_payments",
     "raw_products",
-    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -6342,7 +6342,7 @@
    "unchecked": [
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
+    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -6393,10 +6393,10 @@
    "second_fault": "orders_clean: yesterday's copy was never replaced",
    "unchecked": [
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
-    "raw_payments",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_refunds",
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -6499,7 +6499,7 @@
     "payments_by_order",
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -6583,12 +6583,12 @@
    "failed_checks": 7,
    "noticed_at_fault": true,
    "alert": "channel_conversion.percent_buying average",
-   "second_fault": "raw_payments.amount: four values in ten are empty",
+   "second_fault": "raw_refunds.amount: values are 100 times too large",
    "unchecked": [
     "customer_value",
     "payments_by_order",
     "raw_order_items",
-    "raw_payments",
+    "raw_refunds",
     "raw_visits",
     "refunds_by_order"
    ],
@@ -6602,7 +6602,7 @@
     },
     "plus an unrelated fault": {
      "ranking": 1.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
@@ -6616,7 +6616,7 @@
     },
     "both": {
      "ranking": 0.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
@@ -6626,7 +6626,7 @@
     "one fault": 1,
     "plus an unrelated fault": 1,
     "40% of tables unchecked": 2,
-    "both": 2
+    "both": 4
    }
   },
   {
@@ -6744,10 +6744,10 @@
    "second_fault": "order_lines.revenue: values are 100 times too large",
    "unchecked": [
     "customer_value",
-    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -6849,10 +6849,10 @@
    "second_fault": "daily_sales.week_average: values are 100 times too large",
    "unchecked": [
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_payments",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -6899,14 +6899,14 @@
    "failed_checks": 3,
    "noticed_at_fault": true,
    "alert": "channel_conversion.visitors average",
-   "second_fault": "raw_refunds: four rows in ten arrive twice",
+   "second_fault": "raw_payments.order_id: the column was renamed",
    "unchecked": [
     "customer_value",
     "order_totals",
-    "payments_by_order",
     "raw_orders",
-    "raw_refunds",
-    "raw_visits"
+    "raw_payments",
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -6961,8 +6961,8 @@
     "orders_clean",
     "payments_by_order",
     "raw_orders",
-    "raw_payments",
     "raw_products",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -7013,9 +7013,9 @@
    "second_fault": "raw_products: half of the rows are missing",
    "unchecked": [
     "orders_clean",
-    "payments_by_order",
-    "raw_refunds",
-    "raw_visits"
+    "raw_payments",
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -7066,11 +7066,11 @@
    "unchecked": [
     "order_lines",
     "order_totals",
+    "payments_by_order",
     "raw_order_items",
     "raw_orders",
-    "raw_payments",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_refunds",
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -7230,8 +7230,8 @@
     "order_totals",
     "raw_customers",
     "raw_orders",
-    "raw_products",
-    "raw_refunds"
+    "raw_payments",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -7281,7 +7281,7 @@
    "second_fault": "daily_sales: yesterday's copy was never replaced",
    "unchecked": [
     "payments_by_order",
-    "raw_refunds",
+    "raw_payments",
     "raw_visits",
     "refunds_by_order"
    ],
@@ -7335,9 +7335,9 @@
     "customer_value",
     "order_lines",
     "order_totals",
+    "payments_by_order",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -7384,13 +7384,13 @@
    "failed_checks": 12,
    "noticed_at_fault": true,
    "alert": "channel_conversion.percent_buying average",
-   "second_fault": "raw_payments: no new rows for three days",
+   "second_fault": "raw_refunds: no new rows for three days",
    "unchecked": [
     "order_lines",
+    "payments_by_order",
     "raw_orders",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -7442,8 +7442,8 @@
     "orders_clean",
     "payments_by_order",
     "raw_order_items",
+    "raw_payments",
     "raw_products",
-    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -7541,12 +7541,12 @@
    "failed_checks": 16,
    "noticed_at_fault": true,
    "alert": "unpaid_orders.owed average",
-   "second_fault": "raw_orders.ordered_on: the column was renamed",
+   "second_fault": "refunds_by_order.order_id: four values in ten are empty",
    "unchecked": [
     "customer_value",
     "order_lines",
     "order_totals",
-    "raw_refunds",
+    "raw_payments",
     "raw_visits"
    ],
    "credit": {
@@ -7558,11 +7558,11 @@
      "furthest by column": 1.0
     },
     "plus an unrelated fault": {
-     "ranking": 0.0,
-     "score only": 0.0,
+     "ranking": 1.0,
+     "score only": 1.0,
      "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "furthest": 0.5,
+     "furthest by column": 0.5
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
@@ -7572,18 +7572,18 @@
      "furthest by column": 1.0
     },
     "both": {
-     "ranking": 0.0,
-     "score only": 0.0,
-     "nearest": 1.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.5,
+     "furthest": 0.5,
+     "furthest by column": 0.5
     }
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 2,
+    "plus an unrelated fault": 1,
     "40% of tables unchecked": 1,
-    "both": 2
+    "both": 1
    }
   },
   {
@@ -7601,7 +7601,7 @@
     "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_refunds",
+    "raw_payments",
     "raw_visits",
     "refunds_by_order"
    ],
@@ -7655,9 +7655,9 @@
     "order_lines",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
     "raw_order_items",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -7708,11 +7708,11 @@
    "unchecked": [
     "order_totals",
     "orders_clean",
-    "payments_by_order",
     "raw_orders",
+    "raw_payments",
     "raw_products",
-    "raw_refunds",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -7815,8 +7815,8 @@
    "unchecked": [
     "customer_value",
     "order_lines",
-    "raw_customers",
-    "refunds_by_order"
+    "payments_by_order",
+    "raw_customers"
    ],
    "credit": {
     "one fault": {
@@ -7863,15 +7863,15 @@
    "failed_checks": 3,
    "noticed_at_fault": true,
    "alert": "channel_conversion.percent_buying average",
-   "second_fault": "raw_refunds.order_id: four values in ten are empty",
+   "second_fault": "raw_payments.amount: the column was renamed",
    "unchecked": [
     "customer_value",
     "order_totals",
     "payments_by_order",
     "raw_order_items",
     "raw_orders",
-    "raw_payments",
     "raw_products",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -7977,8 +7977,8 @@
     "customer_value",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
-    "raw_customers"
+    "raw_customers",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -8031,9 +8031,9 @@
     "order_lines",
     "order_totals",
     "orders_clean",
+    "payments_by_order",
     "raw_order_items",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -8080,7 +8080,7 @@
    "failed_checks": 20,
    "noticed_at_fault": true,
    "alert": "country_sales.repeat_share average",
-   "second_fault": "raw_refunds.order_id: the column was renamed",
+   "second_fault": "raw_payments.amount: values are 100 times too large",
    "unchecked": [
     "order_lines",
     "orders_clean",
@@ -8100,7 +8100,7 @@
      "score only": 1.0,
      "nearest": 0.0,
      "furthest": 0.5,
-     "furthest by column": 0.5
+     "furthest by column": 1.0
     },
     "40% of tables unchecked": {
      "ranking": 0.0,
@@ -8132,7 +8132,7 @@
    "failed_checks": 20,
    "noticed_at_fault": true,
    "alert": "category_sales.revenue average",
-   "second_fault": "raw_payments: no new rows for three days",
+   "second_fault": "raw_refunds: no new rows for three days",
    "unchecked": [
     "order_lines",
     "raw_customers",
@@ -8557,10 +8557,10 @@
     "customer_value",
     "order_lines",
     "order_totals",
+    "payments_by_order",
     "raw_orders",
-    "raw_refunds",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_payments",
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -8609,10 +8609,10 @@
    "alert": "category_sales.category known values",
    "second_fault": "order_totals.paid: values are 100 times too large",
    "unchecked": [
-    "payments_by_order",
     "raw_order_items",
     "raw_orders",
-    "raw_payments"
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -8667,8 +8667,8 @@
     "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_products",
-    "raw_refunds"
+    "raw_payments",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -8715,17 +8715,17 @@
    "failed_checks": 2,
    "noticed_at_fault": true,
    "alert": "category_sales.units average",
-   "second_fault": "raw_payments.paid_on: four values in ten are empty",
+   "second_fault": "raw_payments.payment_id: four values in ten are empty",
    "unchecked": [
     "customer_value",
     "order_lines",
     "order_totals",
-    "payments_by_order",
     "raw_orders",
     "raw_payments",
     "raw_products",
     "raw_refunds",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -8776,10 +8776,10 @@
    "unchecked": [
     "customer_value",
     "order_lines",
-    "payments_by_order",
     "raw_order_items",
-    "raw_refunds",
-    "raw_visits"
+    "raw_payments",
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -8826,13 +8826,13 @@
    "failed_checks": 2,
    "noticed_at_fault": true,
    "alert": "category_sales.units average",
-   "second_fault": "raw_refunds.refunded_on: four values in ten are empty",
+   "second_fault": "raw_payments.paid_on: four values in ten are empty",
    "unchecked": [
     "order_totals",
-    "payments_by_order",
     "raw_customers",
     "raw_products",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -8884,9 +8884,9 @@
     "customer_value",
     "order_totals",
     "orders_clean",
+    "payments_by_order",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -8983,7 +8983,7 @@
    "failed_checks": 17,
    "noticed_at_fault": true,
    "alert": "country_sales.revenue average",
-   "second_fault": "raw_refunds: four rows in ten arrive twice",
+   "second_fault": "raw_payments.order_id: the column was renamed",
    "unchecked": [
     "customer_value",
     "order_totals",
@@ -9039,8 +9039,8 @@
     "order_totals",
     "raw_customers",
     "raw_orders",
-    "raw_payments",
     "raw_products",
+    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -9095,8 +9095,8 @@
     "orders_clean",
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
-    "raw_products"
+    "raw_products",
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -9166,7 +9166,7 @@
     "order_totals",
     "orders_clean",
     "raw_orders",
-    "raw_payments"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -9257,34 +9257,268 @@
    }
   },
   {
-   "fault": "payments_by_order: half of the rows are missing",
+   "fault": "refunds_by_order: half of the rows are missing",
    "kind": "lost_rows",
-   "table": "payments_by_order",
+   "table": "refunds_by_order",
+   "seed": 31,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "refunds_by_order: half of the rows are missing",
+   "kind": "lost_rows",
+   "table": "refunds_by_order",
+   "seed": 32,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "refunds_by_order: four rows in ten arrive twice",
+   "kind": "repeated_rows",
+   "table": "refunds_by_order",
    "seed": 31,
    "failed_checks": 4,
    "noticed_at_fault": true,
-   "alert": "unpaid_orders.* row count",
-   "second_fault": "raw_orders.ordered_on: four values in ten are empty",
+   "alert": "daily_sales.orders average",
+   "second_fault": "category_sales.place: four values in ten are empty",
    "unchecked": [
-    "customer_value",
-    "payments_by_order",
-    "raw_orders",
-    "raw_payments",
-    "raw_refunds"
+    "order_lines",
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
      "ranking": 1.0,
-     "score only": 0.0,
+     "score only": 1.0,
      "nearest": 0.0,
      "furthest": 1.0,
      "furthest by column": 1.0
     },
     "plus an unrelated fault": {
      "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 0.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    },
+    "both": {
+     "ranking": 0.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 4,
+    "both": 5
+   }
+  },
+  {
+   "fault": "refunds_by_order: four rows in ten arrive twice",
+   "kind": "repeated_rows",
+   "table": "refunds_by_order",
+   "seed": 32,
+   "failed_checks": 8,
+   "noticed_at_fault": true,
+   "alert": "daily_sales.week_average average",
+   "second_fault": "order_lines.quantity: values are 100 times too large",
+   "unchecked": [
+    "customer_value",
+    "orders_clean",
+    "raw_customers",
+    "raw_orders",
+    "raw_products",
+    "raw_visits",
+    "refunds_by_order"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 0.5,
+     "furthest by column": 1.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 0.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    },
+    "both": {
+     "ranking": 0.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 2,
+    "both": 7
+   }
+  },
+  {
+   "fault": "refunds_by_order: yesterday's copy was never replaced",
+   "kind": "not_rebuilt",
+   "table": "refunds_by_order",
+   "seed": 31,
+   "failed_checks": 0,
+   "noticed_at_fault": false,
+   "alert": null
+  },
+  {
+   "fault": "refunds_by_order: yesterday's copy was never replaced",
+   "kind": "not_rebuilt",
+   "table": "refunds_by_order",
+   "seed": 32,
+   "failed_checks": 0,
+   "noticed_at_fault": false,
+   "alert": null
+  },
+  {
+   "fault": "refunds_by_order.order_id: four values in ten are empty",
+   "kind": "nulls",
+   "table": "refunds_by_order",
+   "seed": 31,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "refunds_by_order.order_id: four values in ten are empty",
+   "kind": "nulls",
+   "table": "refunds_by_order",
+   "seed": 32,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "refunds_by_order.refunded: four values in ten are empty",
+   "kind": "nulls",
+   "table": "refunds_by_order",
+   "seed": 31,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "refunds_by_order.refunded: four values in ten are empty",
+   "kind": "nulls",
+   "table": "refunds_by_order",
+   "seed": 32,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": null
+  },
+  {
+   "fault": "refunds_by_order.refunded: values are 100 times too large",
+   "kind": "wrong_unit",
+   "table": "refunds_by_order",
+   "seed": 31,
+   "failed_checks": 9,
+   "noticed_at_fault": true,
+   "alert": "daily_sales.margin average",
+   "second_fault": "raw_payments: four rows in ten arrive twice",
+   "unchecked": [
+    "order_totals",
+    "raw_customers",
+    "raw_order_items",
+    "raw_orders",
+    "raw_refunds",
+    "raw_visits"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 0.0,
      "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.5,
+     "furthest by column": 0.5
+    },
+    "40% of tables unchecked": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "both": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.5,
+     "furthest": 0.5,
+     "furthest by column": 0.5
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 2,
+    "40% of tables unchecked": 1,
+    "both": 1
+   }
+  },
+  {
+   "fault": "refunds_by_order.refunded: values are 100 times too large",
+   "kind": "wrong_unit",
+   "table": "refunds_by_order",
+   "seed": 32,
+   "failed_checks": 9,
+   "noticed_at_fault": true,
+   "alert": "daily_sales.margin average",
+   "second_fault": "country_sales.repeat_share: four values in ten are empty",
+   "unchecked": [
+    "customer_value",
+    "order_lines",
+    "order_totals",
+    "raw_customers",
+    "raw_order_items",
+    "raw_payments",
+    "refunds_by_order"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
      "furthest by column": 1.0
     },
     "40% of tables unchecked": {
@@ -9305,8 +9539,61 @@
    "place": {
     "one fault": 1,
     "plus an unrelated fault": 1,
-    "40% of tables unchecked": 2,
-    "both": 2
+    "40% of tables unchecked": 3,
+    "both": 3
+   }
+  },
+  {
+   "fault": "payments_by_order: half of the rows are missing",
+   "kind": "lost_rows",
+   "table": "payments_by_order",
+   "seed": 31,
+   "failed_checks": 4,
+   "noticed_at_fault": true,
+   "alert": "unpaid_orders.* row count",
+   "second_fault": "raw_orders.ordered_on: four values in ten are empty",
+   "unchecked": [
+    "customer_value",
+    "raw_orders",
+    "raw_payments",
+    "raw_refunds",
+    "refunds_by_order"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 0.5,
+     "furthest by column": 1.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "both": {
+     "ranking": 1.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 0.5,
+     "furthest by column": 1.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 1,
+    "both": 1
    }
   },
   {
@@ -9323,7 +9610,7 @@
     "order_totals",
     "orders_clean",
     "payments_by_order",
-    "raw_payments",
+    "raw_refunds",
     "raw_visits",
     "refunds_by_order"
    ],
@@ -9372,13 +9659,13 @@
    "failed_checks": 9,
    "noticed_at_fault": true,
    "alert": "daily_sales.margin average",
-   "second_fault": "raw_payments.paid_on: four values in ten are empty",
+   "second_fault": "raw_payments.payment_id: four values in ten are empty",
    "unchecked": [
     "order_totals",
-    "payments_by_order",
     "raw_order_items",
-    "raw_payments",
-    "raw_products"
+    "raw_products",
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -9396,25 +9683,25 @@
      "furthest by column": 1.0
     },
     "40% of tables unchecked": {
-     "ranking": 0.0,
-     "score only": 0.3333333333333333,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
     },
     "both": {
-     "ranking": 0.0,
-     "score only": 0.3333333333333333,
-     "nearest": 0.0,
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 1.0,
      "furthest": 0.0,
-     "furthest by column": 0.0
+     "furthest by column": 1.0
     }
    },
    "place": {
     "one fault": 1,
     "plus an unrelated fault": 1,
-    "40% of tables unchecked": 3,
-    "both": 3
+    "40% of tables unchecked": 1,
+    "both": 1
    }
   },
   {
@@ -9428,7 +9715,7 @@
    "second_fault": "raw_orders.ordered_on: four values in ten are empty",
    "unchecked": [
     "raw_orders",
-    "raw_payments"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -9479,7 +9766,7 @@
    "unchecked": [
     "customer_value",
     "raw_customers",
-    "raw_payments"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -9514,8 +9801,8 @@
    "place": {
     "one fault": 3,
     "plus an unrelated fault": 3,
-    "40% of tables unchecked": 4,
-    "both": 4
+    "40% of tables unchecked": 3,
+    "both": 3
    }
   },
   {
@@ -9535,14 +9822,14 @@
    "failed_checks": 4,
    "noticed_at_fault": true,
    "alert": "unpaid_orders.* row count",
-   "second_fault": "country_sales.country: every text value changed to upper case",
+   "second_fault": "raw_refunds.refunded_on: the column was renamed",
    "unchecked": [
     "customer_value",
     "order_totals",
+    "payments_by_order",
     "raw_order_items",
-    "raw_products",
-    "raw_refunds",
-    "refunds_by_order"
+    "raw_payments",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -9556,29 +9843,29 @@
      "ranking": 1.0,
      "score only": 0.0,
      "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
+     "furthest": 0.5,
+     "furthest by column": 0.5
     },
     "40% of tables unchecked": {
-     "ranking": 1.0,
+     "ranking": 0.0,
      "score only": 0.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
     },
     "both": {
-     "ranking": 1.0,
+     "ranking": 0.0,
      "score only": 0.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
     }
    },
    "place": {
     "one fault": 1,
     "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
+    "40% of tables unchecked": 3,
+    "both": 4
    }
   },
   {
@@ -9594,8 +9881,8 @@
     "customer_value",
     "orders_clean",
     "raw_order_items",
-    "raw_payments",
-    "raw_products"
+    "raw_products",
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -9645,9 +9932,9 @@
    "second_fault": "order_lines.quantity: four values in ten are empty",
    "unchecked": [
     "customer_value",
-    "payments_by_order",
     "raw_payments",
-    "raw_refunds"
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -9665,25 +9952,25 @@
      "furthest by column": 1.0
     },
     "40% of tables unchecked": {
-     "ranking": 0.0,
-     "score only": 0.5,
+     "ranking": 1.0,
+     "score only": 1.0,
      "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "furthest": 1.0,
+     "furthest by column": 1.0
     },
     "both": {
-     "ranking": 0.0,
-     "score only": 0.5,
+     "ranking": 1.0,
+     "score only": 1.0,
      "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "furthest": 0.5,
+     "furthest by column": 1.0
     }
    },
    "place": {
     "one fault": 1,
     "plus an unrelated fault": 1,
-    "40% of tables unchecked": 2,
-    "both": 2
+    "40% of tables unchecked": 1,
+    "both": 1
    }
   },
   {
@@ -9752,8 +10039,8 @@
     "customer_value",
     "payments_by_order",
     "raw_order_items",
+    "raw_payments",
     "raw_products",
-    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -9773,7 +10060,7 @@
     },
     "40% of tables unchecked": {
      "ranking": 0.0,
-     "score only": 1.0,
+     "score only": 0.5,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
@@ -9806,7 +10093,7 @@
     "customer_value",
     "payments_by_order",
     "raw_orders",
-    "raw_payments",
+    "raw_refunds",
     "raw_visits",
     "refunds_by_order"
    ],
@@ -9827,7 +10114,7 @@
     },
     "40% of tables unchecked": {
      "ranking": 0.0,
-     "score only": 0.5,
+     "score only": 1.0,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
@@ -9848,293 +10135,6 @@
    }
   },
   {
-   "fault": "refunds_by_order: half of the rows are missing",
-   "kind": "lost_rows",
-   "table": "refunds_by_order",
-   "seed": 31,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "refunds_by_order: half of the rows are missing",
-   "kind": "lost_rows",
-   "table": "refunds_by_order",
-   "seed": 32,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "refunds_by_order: four rows in ten arrive twice",
-   "kind": "repeated_rows",
-   "table": "refunds_by_order",
-   "seed": 31,
-   "failed_checks": 4,
-   "noticed_at_fault": true,
-   "alert": "daily_sales.orders average",
-   "second_fault": "category_sales.place: four values in ten are empty",
-   "unchecked": [
-    "order_lines",
-    "payments_by_order",
-    "raw_payments"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
-   }
-  },
-  {
-   "fault": "refunds_by_order: four rows in ten arrive twice",
-   "kind": "repeated_rows",
-   "table": "refunds_by_order",
-   "seed": 32,
-   "failed_checks": 8,
-   "noticed_at_fault": true,
-   "alert": "daily_sales.week_average average",
-   "second_fault": "order_lines.quantity: values are 100 times too large",
-   "unchecked": [
-    "customer_value",
-    "orders_clean",
-    "payments_by_order",
-    "raw_customers",
-    "raw_orders",
-    "raw_products",
-    "raw_visits"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 0.5,
-     "furthest by column": 1.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 0.5,
-     "furthest by column": 1.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
-   }
-  },
-  {
-   "fault": "refunds_by_order: yesterday's copy was never replaced",
-   "kind": "not_rebuilt",
-   "table": "refunds_by_order",
-   "seed": 31,
-   "failed_checks": 0,
-   "noticed_at_fault": false,
-   "alert": null
-  },
-  {
-   "fault": "refunds_by_order: yesterday's copy was never replaced",
-   "kind": "not_rebuilt",
-   "table": "refunds_by_order",
-   "seed": 32,
-   "failed_checks": 0,
-   "noticed_at_fault": false,
-   "alert": null
-  },
-  {
-   "fault": "refunds_by_order.order_id: four values in ten are empty",
-   "kind": "nulls",
-   "table": "refunds_by_order",
-   "seed": 31,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "refunds_by_order.order_id: four values in ten are empty",
-   "kind": "nulls",
-   "table": "refunds_by_order",
-   "seed": 32,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "refunds_by_order.refunded: four values in ten are empty",
-   "kind": "nulls",
-   "table": "refunds_by_order",
-   "seed": 31,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "refunds_by_order.refunded: four values in ten are empty",
-   "kind": "nulls",
-   "table": "refunds_by_order",
-   "seed": 32,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": null
-  },
-  {
-   "fault": "refunds_by_order.refunded: values are 100 times too large",
-   "kind": "wrong_unit",
-   "table": "refunds_by_order",
-   "seed": 31,
-   "failed_checks": 9,
-   "noticed_at_fault": true,
-   "alert": "daily_sales.margin average",
-   "second_fault": "raw_payments.state: the column was renamed",
-   "unchecked": [
-    "order_totals",
-    "raw_customers",
-    "raw_order_items",
-    "raw_orders",
-    "raw_payments",
-    "raw_visits"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 0.5,
-     "furthest by column": 0.5
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.5,
-     "furthest": 0.5,
-     "furthest by column": 0.5
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
-   }
-  },
-  {
-   "fault": "refunds_by_order.refunded: values are 100 times too large",
-   "kind": "wrong_unit",
-   "table": "refunds_by_order",
-   "seed": 32,
-   "failed_checks": 9,
-   "noticed_at_fault": true,
-   "alert": "daily_sales.margin average",
-   "second_fault": "country_sales.repeat_share: four values in ten are empty",
-   "unchecked": [
-    "customer_value",
-    "order_lines",
-    "order_totals",
-    "payments_by_order",
-    "raw_customers",
-    "raw_order_items",
-    "raw_refunds"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 1.0,
-     "score only": 0.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 1,
-    "40% of tables unchecked": 1,
-    "both": 1
-   }
-  },
-  {
    "fault": "order_totals: half of the rows are missing",
    "kind": "lost_rows",
    "table": "order_totals",
@@ -10145,10 +10145,10 @@
    "second_fault": "country_sales.repeat_share: four values in ten are empty",
    "unchecked": [
     "order_totals",
+    "payments_by_order",
     "raw_order_items",
     "raw_orders",
-    "raw_refunds",
-    "refunds_by_order"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -10195,14 +10195,14 @@
    "failed_checks": 12,
    "noticed_at_fault": true,
    "alert": "daily_sales.revenue average",
-   "second_fault": "payments_by_order: half of the rows are missing",
+   "second_fault": "refunds_by_order: half of the rows are missing",
    "unchecked": [
     "customer_value",
     "order_lines",
     "order_totals",
     "orders_clean",
     "payments_by_order",
-    "raw_refunds",
+    "raw_payments",
     "refunds_by_order"
    ],
    "credit": {
@@ -10255,7 +10255,7 @@
     "customer_value",
     "orders_clean",
     "raw_customers",
-    "raw_payments"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -10353,7 +10353,7 @@
    "failed_checks": 2,
    "noticed_at_fault": true,
    "alert": "daily_sales.* freshness",
-   "second_fault": "payments_by_order: half of the rows are missing",
+   "second_fault": "refunds_by_order: half of the rows are missing",
    "unchecked": [
     "order_lines",
     "raw_order_items",
@@ -10414,13 +10414,13 @@
     "order_lines",
     "order_totals",
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_payments",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_refunds",
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -10467,7 +10467,7 @@
    "failed_checks": 2,
    "noticed_at_fault": true,
    "alert": "unpaid_orders.order_id empty values",
-   "second_fault": "raw_payments.state: every text value changed to upper case",
+   "second_fault": "raw_payments: no new rows for three days",
    "unchecked": [
     "order_totals",
     "raw_orders",
@@ -10507,9 +10507,9 @@
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 3,
+    "plus an unrelated fault": 2,
     "40% of tables unchecked": 2,
-    "both": 4
+    "both": 3
    }
   },
   {
@@ -10575,9 +10575,9 @@
    "unchecked": [
     "customer_value",
     "order_lines",
-    "payments_by_order",
     "raw_customers",
-    "raw_payments"
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -10628,7 +10628,7 @@
    "unchecked": [
     "customer_value",
     "payments_by_order",
-    "raw_payments",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -10731,68 +10731,13 @@
    "failed_checks": 4,
    "noticed_at_fault": true,
    "alert": "daily_sales.week_average average",
-   "second_fault": "raw_payments.paid_on: the column was renamed",
+   "second_fault": "raw_payments.payment_id: the column was renamed",
    "unchecked": [
     "order_lines",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
-    "raw_order_items",
-    "raw_orders"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 0.0,
-     "score only": 1.0,
-     "nearest": 1.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 0.0,
-     "score only": 0.3333333333333333,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    },
-    "both": {
-     "ranking": 0.0,
-     "score only": 0.3333333333333333,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 2,
-    "40% of tables unchecked": 2,
-    "both": 2
-   }
-  },
-  {
-   "fault": "order_totals.gross: four values in ten are empty",
-   "kind": "nulls",
-   "table": "order_totals",
-   "seed": 31,
-   "failed_checks": 3,
-   "noticed_at_fault": true,
-   "alert": "unpaid_orders.* row count",
-   "second_fault": "unpaid_orders.ordered_on: four values in ten are empty",
-   "unchecked": [
-    "payments_by_order",
-    "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_payments",
-    "raw_products",
     "refunds_by_order"
    ],
    "credit": {
@@ -10807,8 +10752,63 @@
      "ranking": 1.0,
      "score only": 1.0,
      "nearest": 1.0,
+     "furthest": 0.0,
+     "furthest by column": 1.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 0.0,
+     "score only": 0.3333333333333333,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    },
+    "both": {
+     "ranking": 0.0,
+     "score only": 0.3333333333333333,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 1,
+    "40% of tables unchecked": 2,
+    "both": 2
+   }
+  },
+  {
+   "fault": "order_totals.gross: four values in ten are empty",
+   "kind": "nulls",
+   "table": "order_totals",
+   "seed": 31,
+   "failed_checks": 3,
+   "noticed_at_fault": true,
+   "alert": "unpaid_orders.* row count",
+   "second_fault": "refunds_by_order.order_id: four values in ten are empty",
+   "unchecked": [
+    "payments_by_order",
+    "raw_customers",
+    "raw_order_items",
+    "raw_orders",
+    "raw_products",
+    "raw_refunds",
+    "refunds_by_order"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 0.0,
+     "score only": 1.0,
+     "nearest": 1.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
@@ -10827,7 +10827,7 @@
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 1,
+    "plus an unrelated fault": 2,
     "40% of tables unchecked": 1,
     "both": 1
    }
@@ -10843,10 +10843,10 @@
    "second_fault": "customer_value.lifetime: values are 100 times too large",
    "unchecked": [
     "orders_clean",
+    "payments_by_order",
     "raw_order_items",
     "raw_orders",
-    "raw_payments",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -11002,13 +11002,13 @@
    "failed_checks": 7,
    "noticed_at_fault": true,
    "alert": "country_sales.revenue average",
-   "second_fault": "raw_refunds.order_id: four values in ten are empty",
+   "second_fault": "raw_payments.amount: the column was renamed",
    "unchecked": [
     "customer_value",
     "order_totals",
+    "payments_by_order",
     "raw_orders",
-    "raw_products",
-    "refunds_by_order"
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -11020,21 +11020,21 @@
     },
     "plus an unrelated fault": {
      "ranking": 0.0,
-     "score only": 0.0,
+     "score only": 1.0,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
     },
     "40% of tables unchecked": {
      "ranking": 0.0,
-     "score only": 0.5,
+     "score only": 1.0,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
     },
     "both": {
      "ranking": 0.0,
-     "score only": 0.5,
+     "score only": 1.0,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
@@ -11042,7 +11042,7 @@
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 3,
+    "plus an unrelated fault": 2,
     "40% of tables unchecked": 2,
     "both": 2
    }
@@ -11055,12 +11055,12 @@
    "failed_checks": 7,
    "noticed_at_fault": true,
    "alert": "daily_sales.week_average average",
-   "second_fault": "refunds_by_order: half of the rows are missing",
+   "second_fault": "payments_by_order: half of the rows are missing",
    "unchecked": [
     "order_lines",
     "orders_clean",
-    "raw_products",
-    "raw_refunds"
+    "raw_payments",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -11072,7 +11072,7 @@
     },
     "plus an unrelated fault": {
      "ranking": 0.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 1.0,
      "furthest": 0.0,
      "furthest by column": 0.0
@@ -11086,7 +11086,7 @@
     },
     "both": {
      "ranking": 0.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 1.0,
      "furthest": 0.0,
      "furthest by column": 0.0
@@ -11094,9 +11094,9 @@
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 2,
+    "plus an unrelated fault": 3,
     "40% of tables unchecked": 1,
-    "both": 2
+    "both": 4
    }
   },
   {
@@ -11113,9 +11113,9 @@
     "order_lines",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
     "raw_customers",
-    "raw_refunds"
+    "raw_payments",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -11134,14 +11134,14 @@
     },
     "40% of tables unchecked": {
      "ranking": 0.0,
-     "score only": 1.0,
+     "score only": 0.5,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
     },
     "both": {
      "ranking": 0.0,
-     "score only": 1.0,
+     "score only": 0.5,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
@@ -11164,9 +11164,9 @@
    "alert": "daily_sales.revenue average",
    "second_fault": "raw_customers: four rows in ten arrive twice",
    "unchecked": [
+    "payments_by_order",
     "raw_order_items",
-    "raw_products",
-    "refunds_by_order"
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -11185,14 +11185,14 @@
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
-     "score only": 0.0,
+     "score only": 1.0,
      "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
     },
     "both": {
      "ranking": 1.0,
-     "score only": 0.0,
+     "score only": 1.0,
      "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
@@ -11217,10 +11217,10 @@
    "unchecked": [
     "customer_value",
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_products",
-    "refunds_by_order"
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -11272,10 +11272,10 @@
     "customer_value",
     "order_lines",
     "orders_clean",
-    "payments_by_order",
     "raw_payments",
     "raw_refunds",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -11326,9 +11326,9 @@
    "unchecked": [
     "order_lines",
     "orders_clean",
-    "raw_products",
-    "raw_refunds",
-    "refunds_by_order"
+    "payments_by_order",
+    "raw_payments",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -11375,14 +11375,14 @@
    "failed_checks": 2,
    "noticed_at_fault": true,
    "alert": "daily_sales.margin average",
-   "second_fault": "raw_payments.state: four values in ten are empty",
+   "second_fault": "raw_payments: half of the rows are missing",
    "unchecked": [
     "customer_value",
     "orders_clean",
-    "payments_by_order",
     "raw_order_items",
     "raw_orders",
-    "raw_products"
+    "raw_products",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -11418,7 +11418,7 @@
     "one fault": 1,
     "plus an unrelated fault": 4,
     "40% of tables unchecked": 1,
-    "both": 5
+    "both": 6
    }
   },
   {
@@ -11434,8 +11434,8 @@
     "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_payments",
     "raw_products",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -11488,10 +11488,10 @@
     "customer_value",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
     "raw_orders",
-    "raw_payments",
-    "raw_products"
+    "raw_products",
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -11541,8 +11541,8 @@
    "second_fault": "raw_order_items.unit_price: four values in ten are empty",
    "unchecked": [
     "customer_value",
-    "raw_payments",
     "raw_products",
+    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -11596,11 +11596,11 @@
     "order_lines",
     "order_totals",
     "orders_clean",
+    "payments_by_order",
     "raw_payments",
     "raw_products",
     "raw_refunds",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -11750,15 +11750,15 @@
    "failed_checks": 2,
    "noticed_at_fault": true,
    "alert": "category_sales.* row count",
-   "second_fault": "refunds_by_order: half of the rows are missing",
+   "second_fault": "payments_by_order: half of the rows are missing",
    "unchecked": [
     "customer_value",
     "order_lines",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
     "raw_order_items",
-    "raw_products"
+    "raw_products",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -11770,7 +11770,7 @@
     },
     "plus an unrelated fault": {
      "ranking": 1.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
@@ -11784,7 +11784,7 @@
     },
     "both": {
      "ranking": 1.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
@@ -11875,10 +11875,10 @@
     "order_lines",
     "order_totals",
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
     "raw_order_items",
-    "raw_products",
-    "refunds_by_order"
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -11925,13 +11925,13 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "category_sales.category empty values",
-   "second_fault": "payments_by_order.paid: values are 100 times too large",
+   "second_fault": "refunds_by_order.refunded: values are 100 times too large",
    "unchecked": [
     "order_lines",
     "order_totals",
     "payments_by_order",
     "raw_customers",
-    "raw_refunds",
+    "raw_payments",
     "refunds_by_order"
    ],
    "credit": {
@@ -11944,7 +11944,7 @@
     },
     "plus an unrelated fault": {
      "ranking": 1.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
@@ -11958,7 +11958,7 @@
     },
     "both": {
      "ranking": 1.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
@@ -11979,10 +11979,10 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "category_sales.category known values",
-   "second_fault": "raw_payments: half of the rows are missing",
+   "second_fault": "raw_refunds: half of the rows are missing",
    "unchecked": [
-    "payments_by_order",
-    "raw_order_items"
+    "raw_order_items",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -12082,11 +12082,11 @@
    "second_fault": "country_sales.country: every text value changed to upper case",
    "unchecked": [
     "order_lines",
+    "payments_by_order",
     "raw_order_items",
     "raw_orders",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -12136,11 +12136,11 @@
    "second_fault": "daily_sales.week_average: four values in ten are empty",
    "unchecked": [
     "order_lines",
+    "payments_by_order",
     "raw_customers",
     "raw_orders",
     "raw_payments",
-    "raw_refunds",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -12301,8 +12301,8 @@
     "order_lines",
     "order_totals",
     "orders_clean",
-    "raw_products",
-    "refunds_by_order"
+    "payments_by_order",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -12352,12 +12352,12 @@
    "second_fault": "order_lines.cost: four values in ten are empty",
    "unchecked": [
     "order_lines",
+    "payments_by_order",
     "raw_order_items",
     "raw_orders",
     "raw_payments",
     "raw_products",
-    "raw_refunds",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -12406,10 +12406,10 @@
    "alert": "category_sales.units average",
    "second_fault": "order_lines.cost: values are 100 times too large",
    "unchecked": [
-    "payments_by_order",
     "raw_orders",
+    "raw_payments",
     "raw_products",
-    "raw_refunds"
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -12459,10 +12459,10 @@
    "second_fault": "order_totals.order_id: four values in ten are empty",
    "unchecked": [
     "order_lines",
-    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_products"
+    "raw_products",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -12509,13 +12509,13 @@
    "failed_checks": 2,
    "noticed_at_fault": true,
    "alert": "category_sales.place empty values",
-   "second_fault": "raw_refunds.refunded_on: four values in ten are empty",
+   "second_fault": "raw_payments.paid_on: four values in ten are empty",
    "unchecked": [
     "customer_value",
     "orders_clean",
-    "raw_products",
-    "raw_refunds",
-    "refunds_by_order"
+    "payments_by_order",
+    "raw_payments",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -12615,12 +12615,12 @@
    "second_fault": "order_lines.revenue: values are 100 times too large",
    "unchecked": [
     "customer_value",
+    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_payments",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_refunds",
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -12671,7 +12671,7 @@
    "unchecked": [
     "customer_value",
     "orders_clean",
-    "refunds_by_order"
+    "payments_by_order"
    ],
    "credit": {
     "one fault": {
@@ -12877,9 +12877,9 @@
    "second_fault": "raw_orders: four rows in ten arrive twice",
    "unchecked": [
     "orders_clean",
-    "payments_by_order",
     "raw_orders",
-    "raw_refunds"
+    "raw_payments",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -12928,9 +12928,9 @@
    "alert": "channel_conversion.channel known values",
    "second_fault": "country_sales.revenue: four values in ten are empty",
    "unchecked": [
-    "payments_by_order",
     "raw_orders",
-    "raw_refunds"
+    "raw_payments",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -12995,13 +12995,13 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "channel_conversion.visitors average",
-   "second_fault": "payments_by_order.order_id: four values in ten are empty",
+   "second_fault": "refunds_by_order.order_id: four values in ten are empty",
    "unchecked": [
     "customer_value",
     "orders_clean",
     "raw_order_items",
     "raw_orders",
-    "raw_refunds",
+    "raw_payments",
     "raw_visits"
    ],
    "credit": {
@@ -13028,7 +13028,7 @@
     },
     "both": {
      "ranking": 1.0,
-     "score only": 0.0,
+     "score only": 1.0,
      "nearest": 1.0,
      "furthest": 1.0,
      "furthest by column": 1.0
@@ -13054,7 +13054,7 @@
     "orders_clean",
     "raw_order_items",
     "raw_orders",
-    "raw_payments"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -13125,8 +13125,8 @@
     "order_totals",
     "orders_clean",
     "payments_by_order",
+    "raw_payments",
     "raw_products",
-    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -13177,8 +13177,8 @@
    "second_fault": "raw_products.unit_cost: values are 100 times too large",
    "unchecked": [
     "order_lines",
-    "payments_by_order",
-    "raw_products"
+    "raw_products",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -13243,7 +13243,7 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "channel_conversion.percent_buying average",
-   "second_fault": "raw_payments: four rows in ten arrive twice",
+   "second_fault": "raw_refunds: four rows in ten arrive twice",
    "unchecked": [
     "customer_value",
     "order_totals",
@@ -13300,7 +13300,7 @@
    "unchecked": [
     "order_lines",
     "raw_order_items",
-    "raw_payments",
+    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -13354,10 +13354,10 @@
     "order_lines",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
+    "raw_payments",
     "raw_products",
-    "raw_refunds",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -13408,7 +13408,7 @@
    "unchecked": [
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
+    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -13461,10 +13461,10 @@
     "customer_value",
     "order_totals",
     "orders_clean",
+    "payments_by_order",
     "raw_order_items",
     "raw_orders",
-    "raw_refunds",
-    "refunds_by_order"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -13511,7 +13511,7 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "daily_sales.* row count",
-   "second_fault": "refunds_by_order.refunded: values are 100 times too large",
+   "second_fault": "payments_by_order.paid: values are 100 times too large",
    "unchecked": [
     "orders_clean"
    ],
@@ -13564,9 +13564,9 @@
    "unchecked": [
     "order_totals",
     "orders_clean",
-    "payments_by_order",
     "raw_customers",
-    "raw_refunds"
+    "raw_payments",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -13617,10 +13617,10 @@
    "unchecked": [
     "order_totals",
     "orders_clean",
-    "payments_by_order",
     "raw_order_items",
+    "raw_payments",
     "raw_products",
-    "raw_refunds"
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -13674,8 +13674,8 @@
     "orders_clean",
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
-    "raw_products"
+    "raw_products",
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -13781,10 +13781,10 @@
    "second_fault": "raw_visits.channel: four values in ten are empty",
    "unchecked": [
     "order_lines",
+    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -13831,11 +13831,119 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "daily_sales.orders empty values",
-   "second_fault": "raw_refunds.amount: values are 100 times too large",
+   "second_fault": "raw_payments.state: every text value changed to upper case",
    "unchecked": [
     "order_totals",
     "orders_clean",
     "payments_by_order",
+    "refunds_by_order"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 0.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "both": {
+     "ranking": 0.0,
+     "score only": 1.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 3,
+    "40% of tables unchecked": 1,
+    "both": 2
+   }
+  },
+  {
+   "fault": "daily_sales.orders: values are 100 times too large",
+   "kind": "wrong_unit",
+   "table": "daily_sales",
+   "seed": 31,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": "daily_sales.orders average",
+   "second_fault": "raw_payments.order_id: four values in ten are empty",
+   "unchecked": [
+    "customer_value",
+    "order_lines",
+    "raw_order_items",
+    "raw_products",
+    "raw_visits"
+   ],
+   "credit": {
+    "one fault": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "plus an unrelated fault": {
+     "ranking": 0.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    },
+    "40% of tables unchecked": {
+     "ranking": 1.0,
+     "score only": 1.0,
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
+    },
+    "both": {
+     "ranking": 0.0,
+     "score only": 0.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
+    }
+   },
+   "place": {
+    "one fault": 1,
+    "plus an unrelated fault": 11,
+    "40% of tables unchecked": 1,
+    "both": 11
+   }
+  },
+  {
+   "fault": "daily_sales.orders: values are 100 times too large",
+   "kind": "wrong_unit",
+   "table": "daily_sales",
+   "seed": 32,
+   "failed_checks": 1,
+   "noticed_at_fault": true,
+   "alert": "daily_sales.orders average",
+   "second_fault": "raw_payments.amount: values are 100 times too large",
+   "unchecked": [
+    "customer_value",
+    "order_totals",
+    "orders_clean",
+    "payments_by_order",
+    "raw_orders",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -13876,114 +13984,6 @@
    }
   },
   {
-   "fault": "daily_sales.orders: values are 100 times too large",
-   "kind": "wrong_unit",
-   "table": "daily_sales",
-   "seed": 31,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": "daily_sales.orders average",
-   "second_fault": "raw_refunds: half of the rows are missing",
-   "unchecked": [
-    "customer_value",
-    "order_lines",
-    "raw_order_items",
-    "raw_products",
-    "raw_visits"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 0.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 0.0,
-     "score only": 0.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 2,
-    "40% of tables unchecked": 1,
-    "both": 2
-   }
-  },
-  {
-   "fault": "daily_sales.orders: values are 100 times too large",
-   "kind": "wrong_unit",
-   "table": "daily_sales",
-   "seed": 32,
-   "failed_checks": 1,
-   "noticed_at_fault": true,
-   "alert": "daily_sales.orders average",
-   "second_fault": "raw_refunds.order_id: the column was renamed",
-   "unchecked": [
-    "customer_value",
-    "order_totals",
-    "orders_clean",
-    "payments_by_order",
-    "raw_orders",
-    "raw_payments",
-    "refunds_by_order"
-   ],
-   "credit": {
-    "one fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "plus an unrelated fault": {
-     "ranking": 0.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    },
-    "40% of tables unchecked": {
-     "ranking": 1.0,
-     "score only": 1.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
-    },
-    "both": {
-     "ranking": 0.0,
-     "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
-    }
-   },
-   "place": {
-    "one fault": 1,
-    "plus an unrelated fault": 2,
-    "40% of tables unchecked": 1,
-    "both": 2
-   }
-  },
-  {
    "fault": "daily_sales.revenue: four values in ten are empty",
    "kind": "nulls",
    "table": "daily_sales",
@@ -13995,9 +13995,9 @@
    "unchecked": [
     "customer_value",
     "order_lines",
-    "payments_by_order",
     "raw_customers",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -14049,7 +14049,7 @@
     "payments_by_order",
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -14097,12 +14097,12 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "daily_sales.revenue average",
-   "second_fault": "raw_refunds: no new rows for three days",
+   "second_fault": "raw_payments.amount: four values in ten are empty",
    "unchecked": [
     "customer_value",
     "orders_clean",
     "payments_by_order",
-    "raw_payments",
+    "raw_refunds",
     "raw_visits",
     "refunds_by_order"
    ],
@@ -14115,11 +14115,11 @@
      "furthest by column": 1.0
     },
     "plus an unrelated fault": {
-     "ranking": 0.0,
-     "score only": 1.0,
+     "ranking": 1.0,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.0,
-     "furthest by column": 0.0
+     "furthest by column": 1.0
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
@@ -14129,18 +14129,18 @@
      "furthest by column": 1.0
     },
     "both": {
-     "ranking": 0.0,
-     "score only": 1.0,
+     "ranking": 1.0,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.0,
-     "furthest by column": 0.0
+     "furthest by column": 1.0
     }
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 2,
+    "plus an unrelated fault": 1,
     "40% of tables unchecked": 1,
-    "both": 2
+    "both": 1
    }
   },
   {
@@ -14155,8 +14155,8 @@
    "unchecked": [
     "order_totals",
     "orders_clean",
-    "payments_by_order",
-    "raw_order_items"
+    "raw_order_items",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -14207,8 +14207,8 @@
    "unchecked": [
     "order_totals",
     "orders_clean",
-    "raw_products",
-    "refunds_by_order"
+    "payments_by_order",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -14308,7 +14308,7 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "daily_sales.margin average",
-   "second_fault": "raw_payments.state: four values in ten are empty",
+   "second_fault": "raw_payments: half of the rows are missing",
    "unchecked": [
     "order_lines",
     "orders_clean",
@@ -14364,7 +14364,7 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "daily_sales.margin average",
-   "second_fault": "raw_payments.payment_id: four values in ten are empty",
+   "second_fault": "raw_refunds.order_id: four values in ten are empty",
    "unchecked": [
     "customer_value",
     "order_totals",
@@ -14381,11 +14381,11 @@
      "furthest by column": 1.0
     },
     "plus an unrelated fault": {
-     "ranking": 1.0,
-     "score only": 1.0,
+     "ranking": 0.0,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.0,
-     "furthest by column": 1.0
+     "furthest by column": 0.0
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
@@ -14395,18 +14395,18 @@
      "furthest by column": 1.0
     },
     "both": {
-     "ranking": 1.0,
+     "ranking": 0.0,
      "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.0,
-     "furthest by column": 1.0
+     "furthest by column": 0.0
     }
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 1,
+    "plus an unrelated fault": 2,
     "40% of tables unchecked": 1,
-    "both": 1
+    "both": 3
    }
   },
   {
@@ -14482,7 +14482,7 @@
     "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_payments",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -14584,16 +14584,16 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "daily_sales.week_average average",
-   "second_fault": "raw_refunds.amount: the column was renamed",
+   "second_fault": "raw_payments.state: the column was renamed",
    "unchecked": [
     "order_lines",
     "order_totals",
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
     "raw_order_items",
-    "raw_products",
-    "raw_refunds",
-    "refunds_by_order"
+    "raw_payments",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -14645,7 +14645,7 @@
     "order_lines",
     "raw_customers",
     "raw_order_items",
-    "raw_payments"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -14697,10 +14697,10 @@
     "customer_value",
     "order_lines",
     "order_totals",
+    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_payments",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -14803,9 +14803,9 @@
    "second_fault": "country_sales.repeat_share: four values in ten are empty",
    "unchecked": [
     "order_totals",
-    "payments_by_order",
     "raw_customers",
-    "raw_payments"
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -14893,8 +14893,8 @@
     "order_lines",
     "orders_clean",
     "raw_order_items",
-    "raw_payments",
-    "raw_products"
+    "raw_products",
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -14944,9 +14944,9 @@
    "second_fault": "raw_products.product_id: the column was renamed",
    "unchecked": [
     "order_totals",
-    "payments_by_order",
     "raw_products",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -14995,10 +14995,10 @@
    "alert": "country_sales.country known values",
    "second_fault": "order_lines: four rows in ten arrive twice",
    "unchecked": [
+    "payments_by_order",
     "raw_customers",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -15104,8 +15104,8 @@
     "orders_clean",
     "raw_customers",
     "raw_orders",
-    "raw_products",
-    "raw_refunds"
+    "raw_payments",
+    "raw_products"
    ],
    "credit": {
     "one fault": {
@@ -15159,7 +15159,7 @@
     "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_refunds",
+    "raw_payments",
     "raw_visits"
    ],
    "credit": {
@@ -15212,9 +15212,9 @@
     "customer_value",
     "order_totals",
     "orders_clean",
-    "payments_by_order",
+    "raw_payments",
     "raw_products",
-    "raw_refunds"
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -15264,9 +15264,9 @@
    "second_fault": "country_sales: four rows in ten arrive twice",
    "unchecked": [
     "order_totals",
-    "payments_by_order",
     "raw_customers",
-    "raw_orders"
+    "raw_orders",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -15316,7 +15316,7 @@
    "second_fault": "raw_customers.joined_on: four values in ten are empty",
    "unchecked": [
     "orders_clean",
-    "raw_payments",
+    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -15473,14 +15473,14 @@
    "failed_checks": 2,
    "noticed_at_fault": true,
    "alert": "country_sales.revenue average",
-   "second_fault": "raw_payments.state: the column was renamed",
+   "second_fault": "raw_payments: four rows in ten arrive twice",
    "unchecked": [
     "customer_value",
     "order_lines",
     "orders_clean",
     "payments_by_order",
     "raw_customers",
-    "raw_refunds",
+    "raw_payments",
     "refunds_by_order"
    ],
    "credit": {
@@ -15493,7 +15493,7 @@
     },
     "plus an unrelated fault": {
      "ranking": 0.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 1.0,
      "furthest": 0.0,
      "furthest by column": 0.0
@@ -15507,7 +15507,7 @@
     },
     "both": {
      "ranking": 0.0,
-     "score only": 1.0,
+     "score only": 0.0,
      "nearest": 0.0,
      "furthest": 0.0,
      "furthest by column": 0.0
@@ -15515,9 +15515,9 @@
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 2,
+    "plus an unrelated fault": 3,
     "40% of tables unchecked": 2,
-    "both": 2
+    "both": 5
    }
   },
   {
@@ -15570,7 +15570,7 @@
     "order_totals",
     "orders_clean",
     "payments_by_order",
-    "raw_refunds",
+    "raw_payments",
     "refunds_by_order"
    ],
    "credit": {
@@ -15618,7 +15618,7 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "unpaid_orders.* row count",
-   "second_fault": "refunds_by_order: four rows in ten arrive twice",
+   "second_fault": "payments_by_order: four rows in ten arrive twice",
    "unchecked": [
     "order_lines",
     "payments_by_order",
@@ -15679,7 +15679,7 @@
     "order_lines",
     "order_totals",
     "orders_clean",
-    "raw_refunds",
+    "raw_payments",
     "raw_visits"
    ],
    "credit": {
@@ -15727,7 +15727,7 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "unpaid_orders.* row count",
-   "second_fault": "raw_refunds.amount: the column was renamed",
+   "second_fault": "raw_payments.state: the column was renamed",
    "unchecked": [
     "order_lines",
     "order_totals",
@@ -15735,7 +15735,7 @@
     "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_payments"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -15800,12 +15800,12 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "unpaid_orders.order_id empty values",
-   "second_fault": "raw_payments.state: four values in ten are empty",
+   "second_fault": "raw_payments: half of the rows are missing",
    "unchecked": [
     "customer_value",
     "order_lines",
     "orders_clean",
-    "refunds_by_order"
+    "payments_by_order"
    ],
    "credit": {
     "one fault": {
@@ -15957,14 +15957,14 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "unpaid_orders.ordered_on empty values",
-   "second_fault": "raw_payments.state: every text value changed to upper case",
+   "second_fault": "raw_payments: no new rows for three days",
    "unchecked": [
     "order_lines",
     "orders_clean",
     "raw_customers",
     "raw_orders",
-    "raw_payments",
-    "raw_products"
+    "raw_products",
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -16069,9 +16069,9 @@
     "order_lines",
     "order_totals",
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
-    "raw_payments",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -16118,7 +16118,7 @@
    "failed_checks": 1,
    "noticed_at_fault": true,
    "alert": "unpaid_orders.owed average",
-   "second_fault": "country_sales.customers: values are 100 times too large",
+   "second_fault": "raw_refunds: four rows in ten arrive twice",
    "unchecked": [
     "customer_value",
     "order_lines",
@@ -16138,11 +16138,11 @@
      "furthest by column": 1.0
     },
     "plus an unrelated fault": {
-     "ranking": 1.0,
+     "ranking": 0.0,
      "score only": 1.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
-     "furthest by column": 1.0
+     "nearest": 0.0,
+     "furthest": 0.0,
+     "furthest by column": 0.0
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
@@ -16154,14 +16154,14 @@
     "both": {
      "ranking": 1.0,
      "score only": 0.0,
-     "nearest": 1.0,
-     "furthest": 1.0,
+     "nearest": 0.0,
+     "furthest": 0.0,
      "furthest by column": 1.0
     }
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 1,
+    "plus an unrelated fault": 2,
     "40% of tables unchecked": 1,
     "both": 1
    }
@@ -16179,8 +16179,8 @@
     "order_lines",
     "orders_clean",
     "payments_by_order",
-    "raw_payments",
     "raw_products",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -16284,10 +16284,10 @@
     "customer_value",
     "order_lines",
     "orders_clean",
-    "payments_by_order",
     "raw_customers",
     "raw_orders",
-    "raw_payments"
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -16336,7 +16336,7 @@
    "alert": "country_sales.revenue average",
    "second_fault": "daily_sales.orders: values are 100 times too large",
    "unchecked": [
-    "raw_refunds",
+    "raw_payments",
     "raw_visits"
    ],
    "credit": {
@@ -16391,8 +16391,8 @@
     "raw_customers",
     "raw_order_items",
     "raw_orders",
-    "raw_payments",
     "raw_products",
+    "raw_refunds",
     "raw_visits"
    ],
    "credit": {
@@ -16461,10 +16461,10 @@
    "second_fault": "channel_conversion.percent_buying: values are 100 times too large",
    "unchecked": [
     "order_lines",
-    "payments_by_order",
     "raw_orders",
-    "raw_payments",
-    "raw_visits"
+    "raw_refunds",
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -16620,7 +16620,7 @@
    "second_fault": "raw_customers: four rows in ten arrive twice",
    "unchecked": [
     "raw_orders",
-    "raw_payments"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -16667,7 +16667,7 @@
    "failed_checks": 2,
    "noticed_at_fault": true,
    "alert": "country_sales.customers empty values",
-   "second_fault": "order_lines: yesterday's copy was never replaced",
+   "second_fault": "payments_by_order: yesterday's copy was never replaced",
    "unchecked": [
     "customer_value",
     "orders_clean",
@@ -16688,11 +16688,11 @@
      "furthest by column": 1.0
     },
     "plus an unrelated fault": {
-     "ranking": 0.0,
+     "ranking": 1.0,
      "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
     },
     "40% of tables unchecked": {
      "ranking": 1.0,
@@ -16702,18 +16702,18 @@
      "furthest by column": 1.0
     },
     "both": {
-     "ranking": 0.0,
+     "ranking": 1.0,
      "score only": 1.0,
-     "nearest": 0.0,
-     "furthest": 0.0,
-     "furthest by column": 0.0
+     "nearest": 1.0,
+     "furthest": 1.0,
+     "furthest by column": 1.0
     }
    },
    "place": {
     "one fault": 1,
-    "plus an unrelated fault": 2,
+    "plus an unrelated fault": 1,
     "40% of tables unchecked": 1,
-    "both": 2
+    "both": 1
    }
   },
   {
@@ -16727,11 +16727,11 @@
    "second_fault": "raw_products.unit_cost: four values in ten are empty",
    "unchecked": [
     "orders_clean",
+    "payments_by_order",
     "raw_customers",
     "raw_order_items",
     "raw_products",
-    "raw_visits",
-    "refunds_by_order"
+    "raw_visits"
    ],
    "credit": {
     "one fault": {
@@ -16890,7 +16890,7 @@
     "orders_clean",
     "payments_by_order",
     "raw_customers",
-    "raw_payments",
+    "raw_refunds",
     "refunds_by_order"
    ],
    "credit": {
@@ -16997,9 +16997,9 @@
    "unchecked": [
     "order_lines",
     "orders_clean",
-    "payments_by_order",
     "raw_order_items",
-    "raw_refunds"
+    "raw_payments",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -17049,10 +17049,10 @@
    "second_fault": "unpaid_orders: four rows in ten arrive twice",
    "unchecked": [
     "orders_clean",
+    "payments_by_order",
     "raw_order_items",
     "raw_payments",
-    "raw_refunds",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {
@@ -17102,9 +17102,9 @@
    "second_fault": "category_sales.place: four values in ten are empty",
    "unchecked": [
     "order_lines",
-    "payments_by_order",
     "raw_orders",
-    "raw_payments"
+    "raw_refunds",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -17154,10 +17154,10 @@
    "second_fault": "order_totals.margin: values are 100 times too large",
    "unchecked": [
     "orders_clean",
-    "payments_by_order",
     "raw_payments",
     "raw_refunds",
-    "raw_visits"
+    "raw_visits",
+    "refunds_by_order"
    ],
    "credit": {
     "one fault": {
@@ -17211,7 +17211,7 @@
     "orders_clean",
     "raw_customers",
     "raw_orders",
-    "raw_refunds"
+    "raw_payments"
    ],
    "credit": {
     "one fault": {
@@ -17260,10 +17260,10 @@
    "alert": "country_sales.repeat_share average",
    "second_fault": "category_sales.category: four values in ten are empty",
    "unchecked": [
+    "payments_by_order",
     "raw_customers",
     "raw_order_items",
-    "raw_payments",
-    "refunds_by_order"
+    "raw_refunds"
    ],
    "credit": {
     "one fault": {

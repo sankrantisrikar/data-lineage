@@ -1,12 +1,12 @@
 {
  "about": {
-  "date": "2026-12-23T21:43:40+00:00",
-  "commit": "d6cf73d",
+  "date": "2026-12-23T21:57:50+00:00",
+  "commit": "10ef261",
   "machine": "Darwin arm64, 10 cores",
   "python": "3.13.5",
   "sqlglot": "30.41.0",
   "duckdb": "2.0.1",
-  "load_average_at_end": 6.2
+  "load_average_at_end": 4.1
  },
  "summary": {
   "tpch": {

@@ -46,8 +46,11 @@ def labelled_table() -> str:
     rows = []
     for method, title in METHODS.items():
         scores = read("accuracy")["scores"][method]
-        rows.append([title, *(percent(scores[kind][part]) if kind != "filter" or method != "sqlglot" else "none reported"
-                              for kind in ("value", "filter", "either") for part in ("precision", "recall"))])
+        cells = [percent(scores[kind][part])
+                 for kind in ("value", "filter", "either") for part in ("precision", "recall")]
+        if method == "sqlglot":
+            cells[2] = "none reported"
+        rows.append([title, *cells])
     return table(["Method", "Value precision", "Value recall", "Filter precision", "Filter recall", "Either precision",
                   "Either recall"], rows)
 

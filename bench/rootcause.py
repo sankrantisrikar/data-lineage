@@ -11,7 +11,15 @@ from time import perf_counter
 
 from lineage.checks import Result, run_checks
 from lineage.graph import Node
-from lineage.rootcause import Rates, furthest_failing, furthest_failing_by_column, nearest_failing, rank_causes
+from lineage.rootcause import (
+    Rates,
+    Suspect,
+    furthest_failing,
+    furthest_failing_by_column,
+    nearest_failing,
+    rank_by_score,
+    rank_causes,
+)
 from lineage.warehouse import (
     MODELS,
     REPORTS,
@@ -26,20 +34,26 @@ from lineage.warehouse import (
 from .common import resample, save, sign_test
 from .learn_rates import count_failures, rates_without
 
-METHODS = ["ranking", "nearest", "furthest", "furthest by column"]
+METHODS = ["ranking", "score only", "nearest", "furthest", "furthest by column"]
 CONDITIONS = ["one fault", "plus an unrelated fault", "40% of tables unchecked", "both"]
 UNCHECKED = 0.4
-SEEDS = (21, 22)  # not the ones the rates are learned from, nor those of the first version
+SEEDS = (31, 32)  # used nowhere else: the rates come from 11 and 12, earlier versions used 1, 2, 21 and 22
+
+
+def tied_for_first(suspects: list[Suspect]) -> set[str]:
+    return {suspect.table for suspect in suspects if suspects[0].score - suspect.score < 1e-9}
 
 
 def blamed(results: list[Result], failed_models: list[str], alert: Node, rates: Rates) -> tuple[dict[str, set[str]], list[str]]:
     lineage = warehouse_lineage()
     graph = with_failed_builds(lineage, failed_models)
-    suspects = rank_causes(graph, alert, results, rates)
+    suspects = rank_causes(graph, lineage.parents, alert, results, rates)
+    by_score = rank_by_score(graph, alert, results, rates)
     failing_nodes = {result.check.node for result in results if result.failed}
     failing_tables = {node.table for node in failing_nodes}
     return {
-        "ranking": {suspect.table for suspect in suspects if suspects[0].score - suspect.score < 1e-9},
+        "ranking": tied_for_first([suspect for suspect in suspects if suspect.is_origin] or suspects),
+        "score only": tied_for_first(by_score),
         "nearest": nearest_failing(lineage.parents, alert, failing_tables),
         "furthest": furthest_failing(lineage.parents, alert, failing_tables),
         "furthest by column": furthest_failing_by_column(lineage.parents, graph, alert, failing_nodes),
